@@ -1,1 +1,102 @@
-{"checkedAt":null,"sources":[],"scope":"Public directory website checks only; not provider reliability or node health."}
+{
+  "checkedAt": "2026-12-26T12:37:55+00:00",
+  "sources": [
+    {
+      "name": "挂梯子",
+      "url": "https://guatizi.com/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "2d11fc735c35f02768c7fb160e8a62d5aacecbf758e3e4fedbb8d6d898d80834",
+      "content_changed": false
+    },
+    {
+      "name": "机场妈妈",
+      "url": "https://jichangmom.mom/ranking/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "947bcc727b30761007e880f5905e4366e0f50fa115a193ffbbf3e582bce3512b",
+      "content_changed": false
+    },
+    {
+      "name": "机场罗盘",
+      "url": "https://jichanghub.net/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "f7b44f4107cc9be4420d41a9b89c5cafaba162d3794d28eba6e913f5afa6279e",
+      "content_changed": false
+    },
+    {
+      "name": "晚八点",
+      "url": "https://yemaoblog.top/airports/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "eab469b65a2d1c71dc0b4f6a5fd3fe8f3b10c18a3d5b5c4e97f678f3e5073045",
+      "content_changed": false
+    },
+    {
+      "name": "梯子达人",
+      "url": "https://tizidaren.com/jichang-tuijian/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "914693a1cd0851000323009518d38fe29a80cf02ed8d4829eaf7b136799eec9d",
+      "content_changed": false
+    },
+    {
+      "name": "机场节点",
+      "url": "https://jichangjiedian.blog/airports/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "8a9557cbd97ffa068171cd9a9d68951d60829c7986c52a454dafcb932685aa7f",
+      "content_changed": false
+    },
+    {
+      "name": "梯子库",
+      "url": "https://tiziku.blog/nav/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "5175f876e00dd3c7ccde162f21c699843106de6352826f71fe13b17551fc4f98",
+      "content_changed": false
+    },
+    {
+      "name": "机场e",
+      "url": "https://jichangg.world/daquan/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "2696aabb5bac9369cbf599ea11d7db2ddbad71c7a90f5ab138d3b0b4c4e04896",
+      "content_changed": false
+    },
+    {
+      "name": "机场V",
+      "url": "https://jichangv.world/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "d9f25ba67329706c69cca4620f98bd545a3d81631d0f82ab2f2d9bd5fcbc052f",
+      "content_changed": false
+    },
+    {
+      "name": "机场博客",
+      "url": "https://jichangboke.cc/airports/",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "a7bc692455e4eb8a4affb8a05952f228c362b47a6ee815685dfa0458fa2aa373",
+      "content_changed": false
+    },
+    {
+      "name": "机场推荐",
+      "url": "https://jichangtuijian1.com/pianyijichang/ouonetwork",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "b9535fc94dff08d25fff3e81dabf1671ab0577490b51e770510e9e61214ecbe5",
+      "content_changed": false
+    },
+    {
+      "name": "机场精选",
+      "url": "https://jcjingxuan.co/anliangfufei/mojie",
+      "status": "reachable",
+      "http": 200,
+      "fingerprint": "2d5b17ac91987f7d213e1fe067a8c260a75c202355ddfb1caf0e0724a530b871",
+      "content_changed": false
+    }
+  ],
+  "scope": "Public directory website checks only; not provider reliability or node health."
+}
