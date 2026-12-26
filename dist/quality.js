@@ -25,13 +25,23 @@
     const comparable=Boolean(h.known&&band&&peers.length>=4);
     const candidate=comparable&&h.minAge>=5&&meta.sources>=2&&rank<=Math.ceil(peers.length/4);
     const benchmark=!comparable?'unknown':candidate?'candidate':'not-qualified';
-    // Transparent information-based score. No latency, throughput, uptime, or service claims.
-    let score=null,components=null;
+    // Historic information score retained separately; never ranked as quality.
+    let evidenceScore=null;
     if(h.known&&plan?.monthly!==null&&plan?.monthly!==undefined){
-      components={history:Math.min(40,h.minAge*5),sources:Math.min(30,meta.sources*10),price:plan.mode==='month'?20:15,traffic:plan.traffic===null?0:10};
+      evidenceScore=Math.min(40,h.minAge*5)+Math.min(30,meta.sources*10)+(plan.mode==='month'?20:15)+(plan.traffic===null?0:10);
+    }
+    // Quality rubric: 20 history, 35 longitudinal stability, 25 measured network,
+    // 10 compatibility/region fit, and 10 purchase transparency/flexibility.
+    // Reviewed profiles require documented assessments; no inferred quality from price or directory counts.
+    const e=item.profile?.evaluation;
+    let score=null,components=null;
+    if(h.known&&e&&Number.isInteger(e.stability)&&Number.isInteger(e.network)&&e.stability>=0&&e.stability<=5&&e.network>=0&&e.network<=5&&meta.plans.length){
+      components={history:Math.min(20,h.minAge*4),stability:e.stability*7,network:e.network*5,compatibility:(e.compat?5:0)+(e.regions?5:0),value:5+(e.flexibility?5:0)};
       score=Object.values(components).reduce((a,b)=>a+b,0);
     }
-    return {history:h,band,peerCount:peers.length,rank,benchmark,score,components};
+    const qualityBenchmark=Boolean(score!==null&&h.minAge>=5&&e.stability>=4&&e.network>=4);
+    return {history:h,band,peerCount:peers.length,rank,benchmark,score,evidenceScore,components,qualityBenchmark,assessment:e?.basis||null};
+
   }
   const api={bands,tier,history,peerGroups,assess};
   if(typeof module!=='undefined')module.exports=api;else root.RadarQuality=api;
