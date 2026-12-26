@@ -29,3 +29,9 @@ The `dist/` folder is static and portable. For a private repository, the first d
 1. Directory UI, search, filters, details, watchlist, CSV export and source monitoring.
 2. Source-specific adapters, deduplication, evidence and change history.
 3. Optional authorized node monitoring, regional tests and alerting. No login, subscribe or purchase without authorization.
+
+### Filter rules
+
+The directory supports budget bands, line, billing cycle, region, monthly traffic, source count, and price sorting. Actual monthly billing is the default: annual-equivalent prices, prepaid traffic bundles, unknown pricing and non-CNY quotes must not be presented as monthly billing. Switch to effective monthly cost to include explicitly identifiable prepaid recurring cycles. Budget and monthly traffic must match the same quoted plan. Source records remain third-party reports, not verified provider prices. New watchlists start empty; explicitly saved local favorites are preserved.
+
+Run normalization tests: `node tests/filters.test.cjs`.
