@@ -18,11 +18,11 @@ Open http://localhost:8000. No build or package installation required.
 
 ## GitHub Actions
 
-`.github/workflows/source-monitor.yml` is scheduled twice daily (UTC) and can also be run manually. It checks only public directory pages, takes bounded samples, and commits observations. No paid AI call is made. Private-repository GitHub Actions minutes count against the account quota; check billing before increasing frequency. The first release does not automatically discover new providers, parse changing plans or test proxy nodes.
+`.github/workflows/source-monitor.yml` is scheduled twice daily (UTC) and can also be run manually. It checks only public directory pages, takes bounded samples, and commits observations. No paid AI call is made. The public repository uses standard GitHub-hosted runners; check GitHub billing before changing runner type or frequency. The first release does not automatically discover new providers, parse changing plans or test proxy nodes.
 
 ## Deployment
 
-The `dist/` folder is static and portable. For a private repository, the first demo is hosted separately; GitHub Pages is intentionally not enabled. To deploy elsewhere, serve the directory as static files. The ChatGPT Site snapshot is separate from GitHub updates. A future deployment pipeline can connect the two once a supported hosting approach is selected.
+The public GitHub Pages site is hosted at https://greycai.github.io/vpn-radar/. The Pages workflow validates and publishes only the `dist/` directory after changes to `main` or successful Directory source monitor runs, and can also be run manually. The ChatGPT Site remains a separate snapshot. No paid API or custom domain is required.
 
 ## Roadmap
 
