@@ -24758,12 +24758,224 @@
           "本站实际节点测试"
         ]
       }
+    },
+    {
+      "id": "quickqvpn",
+      "name": "QuickQ VPN",
+      "aliases": [
+        "QuickQ",
+        "as6.uk",
+        "quickq.io"
+      ],
+      "records": [
+        {
+          "source": "用户提供入口 · 页面核验",
+          "url": "https://as6.uk/",
+          "date": "2026-12-26",
+          "clients": "官方客户端 iOS、Android、Windows、macOS、Linux",
+          "note": "页面与 quickq.io 可见内容一致；页脚 2015–2026 为品牌自述，非独立核实创立时间。宣称184个国家/地区、10,000+节点，未独立核实；当前结算价待核。"
+        },
+        {
+          "source": "QuickQ 品牌主站",
+          "url": "https://quickq.io/",
+          "date": "2026-12-26",
+          "note": "App Store 与 Google Play 指向此域名。宣传 AI 优化及无日志，非实际服务或审计证明。"
+        },
+        {
+          "source": "Apple 美国区 App Store",
+          "url": "https://apps.apple.com/us/app/quickq-vpn/id1461691334",
+          "date": "2026-12-26",
+          "price": "US$24.99/月（美区 App Store）；US$69.99/3个月；US$259.99/年",
+          "billing": "月付 / 季付 / 年付",
+          "devices": "同一账户3台（产品说明）",
+          "clients": "iOS、iPadOS、macOS、tvOS 官方客户端",
+          "note": "卖家 HongKong IRAY Technology Company Limited；开发者自报可能收集不与身份关联的设备/用户 ID、使用及诊断数据；非 Apple 独立审计。"
+        },
+        {
+          "source": "Google Play · 产品和评论",
+          "url": "https://play.google.com/store/apps/details?hl=zh&id=io.quickq.app.android",
+          "date": "2026-12-26",
+          "clients": "官方客户端 Android、iOS、Windows、macOS、Ubuntu Linux",
+          "protocol": "自称多协议自动选择，具体协议未公开核实",
+          "devices": "同时3台（产品说明）",
+          "note": "2026-09-02更新；3.4/5（249条评价）。2025-05有用户反馈手机断连和闪退；2022有用户反馈视频可用但价格高。开发者自报不收集数据，与 Apple 披露口径不同。"
+        },
+        {
+          "source": "GreatFire · Circumvention Central",
+          "url": "https://cc.greatfire.org/en/provider/QuickQ",
+          "date": "2026-12-24",
+          "regions": "日本、新加坡、美国、香港、韩国、德国（近期出口 IP 样本）",
+          "note": "截至核查：25次大陆测试；下载中位数2.7 MB/s（约21.6 Mbps），网页请求延迟中位数614 ms，图片加载稳定性中位数100%。12月19日日本样本32.1 KB/s、1161 ms；12月21、23日新加坡样本7.8–7.9 MB/s；12月20日美国2.1 MB/s、925 ms。用户提交测试，非节点全天在线率，不代表长连接或晚高峰表现。"
+        },
+        {
+          "source": "GreatFire · 测试定义",
+          "url": "https://cc.greatfire.org/en/about",
+          "note": "稳定性为图片加载验证，延迟为网站往返时间；出口地区来自测试出口 IP。"
+        },
+        {
+          "source": "AppBrain · 历史上架记录",
+          "url": "https://www.appbrain.com/app/quickq-vpn/net.s17s.s17ray",
+          "year": "2019",
+          "note": "同名 QuickQ 旧 Android 应用2019年4月上架、2021年3月下架；非当前包名。品牌历史线索，不等于连续运营证明。"
+        },
+        {
+          "source": "火箭机场 · 资料核验",
+          "url": "https://rocketjichang.blog/knowledge/quickq-vpn-review/",
+          "date": "2026-09-02",
+          "clients": "一体化闭源客户端；未发现标准第三方订阅",
+          "note": "与 LetsVPN 不同；官方人民币价未能核实。9月报告没有找到独立测速，12月 GreatFire 测试为更新的证据。"
+        }
+      ],
+      "tags": [
+        "独立 VPN",
+        "官方客户端",
+        "第三方订阅待核实"
+      ],
+      "compat": "资料称仅官方客户端，第三方订阅未确认",
+      "profile": {
+        "updated": "2026-12-26",
+        "official": "https://as6.uk/",
+        "officialNote": "用户指定入口，页面内容与 quickq.io 品牌主站一致；两域名法律归属未独立核验。建议以官方商店开发者和网站为准。",
+        "summary": "老牌一键式 VPN，而非已确认支持标准订阅的机场。近期大陆第三方测试显示可完成网页资源测试，但延迟偏高、速度波动大；不适合作为未经试用的 AI Coding 主力，FLClash、v2rayN、sing-box 兼容和长连接稳定性待核。",
+        "facts": [
+          [
+            "运营历史",
+            "官网页脚称2015起；2019年同名应用有历史记录，按约7年历史线索估算，连续运营未证实。"
+          ],
+          [
+            "主体",
+            "Apple 卖家 HongKong IRAY Technology Company Limited；Google Play 开发者 QuickQ；区别于 LetsVPN 与同名快客产品。"
+          ],
+          [
+            "近期测试",
+            "GreatFire 25次中国大陆样本：下载中位2.7 MB/s（21.6 Mbps），网页请求往返614 ms，图片加载稳定性中位100%。"
+          ],
+          [
+            "性能限制",
+            "12/19日本仅32.1 KB/s、1161ms，12/21及23新加坡7.8–7.9 MB/s；非随机用户样本，非连续在线率或 AI Coding 测试。"
+          ],
+          [
+            "重点地区",
+            "近月出口样本涵盖日本、新加坡、美国、香港，也有韩国、德国；覆盖规模仅厂商自述。"
+          ],
+          [
+            "客户端与协议",
+            "App 一键登录连接；具体协议、BGP/IPLC/IEPL、Clash/sing-box/v2rayN 标准订阅均未获可靠确认。"
+          ],
+          [
+            "报价与设备",
+            "美区内购月付 US$24.99；季付 US$69.99；年付 US$259.99。官网活动及人民币报价待核，个人产品声明3设备。"
+          ],
+          [
+            "口碑与售后",
+            "Google Play 3.4/5、249条评价（查询时点）；历史有断连、闪退反馈。退款及国内支付渠道未核实。"
+          ],
+          [
+            "隐私与安全",
+            "无日志为厂商声明，未找到独立安全审计；Apple 披露可能收集非关联标识、使用和诊断数据。"
+          ],
+          [
+            "适合你的使用方式",
+            "不满足已确认的 FLClash 标准订阅要求；用于 Codex、ChatGPT、Claude 前仍需长连接、DNS、出口 IP 与晚高峰自测。"
+          ]
+        ],
+        "plans": [
+          {
+            "name": "VIP · App Store 美区",
+            "cycle": "month",
+            "price": 24.99,
+            "currency": "USD",
+            "gb": null,
+            "source": "Apple 美国区 App Store",
+            "note": "公开商店内购价，非网页结算价；税费、地区及活动可能有差异，流量上限未公开核实。"
+          },
+          {
+            "name": "VIP · App Store 美区",
+            "cycle": "quarter",
+            "price": 69.99,
+            "currency": "USD",
+            "gb": null,
+            "source": "Apple 美国区 App Store",
+            "note": "公开商店内购价，非网页结算价；税费、地区及活动可能有差异，流量上限未公开核实。"
+          },
+          {
+            "name": "VIP · App Store 美区",
+            "cycle": "year",
+            "price": 259.99,
+            "currency": "USD",
+            "gb": null,
+            "source": "Apple 美国区 App Store",
+            "note": "公开商店内购价，非网页结算价；税费、地区及活动可能有差异，流量上限未公开核实。"
+          }
+        ],
+        "links": [
+          {
+            "name": "用户提供入口 · 页面核验",
+            "url": "https://as6.uk/"
+          },
+          {
+            "name": "QuickQ 品牌主站",
+            "url": "https://quickq.io/"
+          },
+          {
+            "name": "Apple 美国区 App Store",
+            "url": "https://apps.apple.com/us/app/quickq-vpn/id1461691334"
+          },
+          {
+            "name": "Google Play · 产品和评论",
+            "url": "https://play.google.com/store/apps/details?hl=zh&id=io.quickq.app.android"
+          },
+          {
+            "name": "GreatFire · Circumvention Central",
+            "url": "https://cc.greatfire.org/en/provider/QuickQ"
+          },
+          {
+            "name": "GreatFire · 测试定义",
+            "url": "https://cc.greatfire.org/en/about"
+          },
+          {
+            "name": "AppBrain · 历史上架记录",
+            "url": "https://www.appbrain.com/app/quickq-vpn/net.s17s.s17ray"
+          },
+          {
+            "name": "火箭机场 · 资料核验",
+            "url": "https://rocketjichang.blog/knowledge/quickq-vpn-review/"
+          }
+        ],
+        "evaluation": {
+          "stability": 3,
+          "network": 2,
+          "compat": false,
+          "regions": true,
+          "flexibility": true,
+          "basis": "运营20/20：保守按2019历史上架线索；稳定性21/35：GreatFire重复网页测试但缺连续可用率，有历史投诉；性能10/25：下载波动且网页延迟偏高；兼容与地区5/10：有重点出口样本但未确认第三方标准订阅；报价10/10：商店公开美元价且支持月付。证据 https://cc.greatfire.org/en/provider/QuickQ；未进行本站节点实测。"
+        }
+      },
+      "audit": {
+        "date": "2026-12-26",
+        "fields": {
+          "来源数量": "8",
+          "运营起始年份": "2019",
+          "套餐报价": "US$24.99/月（美区 App Store）；US$69.99/3个月；US$259.99/年",
+          "地区": "日本、新加坡、美国、香港、韩国、德国（近期出口 IP 样本）",
+          "协议": "自称多协议自动选择，具体协议未公开核实",
+          "客户端": "官方客户端 iOS、Android、Windows、macOS、Linux；iOS、iPadOS、macOS、tvOS 官方客户端；官方客户端 Android、iOS、Windows、macOS、Ubuntu Linux；另有其他来源记录",
+          "设备限制": "同一账户3台（产品说明）；同时3台（产品说明）",
+          "计费周期": "月付 / 季付 / 年付"
+        },
+        "missing": [
+          "线路",
+          "付款方式",
+          "流量",
+          "本站实际节点测试"
+        ]
+      }
     }
   ],
   "research": {
     "asOf": "2026-12-26",
-    "catalogAudited": 477,
+    "catalogAudited": 478,
     "newResearch": 82,
-    "profiles": 85
+    "profiles": 86
   }
 }

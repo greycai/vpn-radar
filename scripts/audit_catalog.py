@@ -57,7 +57,7 @@ def main():
             if p and p.get("summary") and p.get("links"):
                 p["links"] = [l for l in p["links"] if valid_url(l.get("url")) and l.get("name")]
                 p["plans"] = [a for a in p.get("plans", []) if a.get("cycle") in ("month","quarter","halfyear","year","prepaid")
-                    and isinstance(a.get("price"), (int,float)) and a["price"]>0 and isinstance(a.get("gb"), (int,float)) and a["gb"]>0 and a.get("name") and a.get("source")]
+                    and isinstance(a.get("price"), (int,float)) and a["price"]>0 and (a.get("gb") is None or (isinstance(a.get("gb"), (int,float)) and a["gb"]>0)) and a.get("currency","CNY") in ("CNY","USD") and a.get("name") and a.get("source")]
                 if entry.get("evaluation") and not p.get("evaluation"):
                     p["evaluation"] = entry["evaluation"]
                 e = p.get("evaluation")

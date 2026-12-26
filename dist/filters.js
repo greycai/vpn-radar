@@ -39,7 +39,7 @@
   function providerMeta(item) {
     const cycles={month:1,quarter:3,halfyear:6,year:12,prepaid:null};
     const cycleLabels={month:'月付',quarter:'季付',halfyear:'半年付',year:'年付',prepaid:'不限时'};
-    const plans=Array.isArray(item.profile?.plans)&&item.profile.plans.length?item.profile.plans.map(p=>({mode:p.cycle,monthly:cycles[p.cycle]?p.price/cycles[p.cycle]:null,traffic:p.cycle==='prepaid'?null:p.gb,amount:p.price,source:p.source,quote:p.name+' · '+cycleLabels[p.cycle]+' ¥'+p.price+' / '+p.gb+'GB'+(p.cycle==='prepaid'?' 总量':'/月')})):item.records.flatMap(r=>['price','plan','annual'].flatMap(k=>parsePlans(r[k],k).map(p=>({...p,source:r.source}))));
+    const plans=Array.isArray(item.profile?.plans)&&item.profile.plans.length?item.profile.plans.map(p=>({mode:p.cycle,monthly:(!p.currency||p.currency==='CNY')&&cycles[p.cycle]?p.price/cycles[p.cycle]:null,traffic:p.cycle==='prepaid'?null:p.gb??null,currency:p.currency||'CNY',amount:p.price,source:p.source,quote:p.name+' · '+cycleLabels[p.cycle]+' '+(p.currency==='USD'?'US$':'¥')+p.price+(p.gb==null?' · 流量未公开':' / '+p.gb+'GB'+(p.cycle==='prepaid'?' 总量':'/月'))})):item.records.flatMap(r=>['price','plan','annual'].flatMap(k=>parsePlans(r[k],k).map(p=>({...p,source:r.source}))));
     const lines=item.records.map(r=>r.line||'').join(' ').toLowerCase();
     const regions=item.records.map(r=>r.regions||'').join(' ');
     const bills=item.records.map(r=>r.billing||'').join(' ');

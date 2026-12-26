@@ -29,3 +29,11 @@ assert.equal(evaluated('魔戒').history.minAge,5);
 assert.equal(evaluated('魔戒').history.maxAge,6);
 assert.equal(Q.assess(prof('wgetcloud'),metas('wgetcloud'),null,g,2026).score,83);
 console.log('Quality evidence tests passed');
+// USD quotes are transparent price evidence but cannot be treated as CNY.
+const quick=prof('quickqvpn'),qm=F.providerMeta(quick);
+assert.equal(F.floor(qm,'monthly'),null);
+assert.equal(F.floor(qm,'effective'),null);
+assert.equal(F.matches(qm,{basis:'monthly',budget:'0:200'}),false);
+assert.equal(evaluated('quickqvpn').score,66);
+assert.equal(evaluated('quickqvpn').qualityBenchmark,false);
+assert.equal(qm.plans[0].traffic,null);
