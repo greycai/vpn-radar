@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');
+const Q=require('../dist/quality.js'), F=require('../dist/filters.js');
+const item=(id,year,price='¥15 / 月 · 100GB',more=true)=>({id,name:id,records:[{source:'A',year,price},...(more?[{source:'B'}]:[])]});
+const a=item('A','2017 年'), b=item('B','2021 年'),c=item('C','2023'),d=item('D','2025'),e=item('E','未公开（2026 年前后）');
+assert.equal(Q.history(item('X','2019 – 2022 年'),2026).minAge,4);
+assert.equal(Q.history(e,2026).known,false);
+const peers=Q.peerGroups([a,b,c,d,e],F.providerMeta,'monthly',2026);
+const assess=x=>Q.assess(x,F.providerMeta(x),F.eligible(F.providerMeta(x),'monthly')[0],peers,2026);
+assert.equal(assess(a).benchmark,'candidate');
+assert.equal(assess(b).benchmark,'not-qualified');
+assert.equal(assess(e).score,null);
+assert.equal(assess(a).score,90);
+assert.equal(Q.assess(a,F.providerMeta(a),null,peers,2026).score,null);
+console.log('Quality evidence tests passed');

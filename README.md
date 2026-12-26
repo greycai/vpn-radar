@@ -35,3 +35,9 @@ The `dist/` folder is static and portable. For a private repository, the first d
 The directory supports budget bands, line, billing cycle, region, monthly traffic, source count, and price sorting. Actual monthly billing is the default: annual-equivalent prices, prepaid traffic bundles, unknown pricing and non-CNY quotes must not be presented as monthly billing. Switch to effective monthly cost to include explicitly identifiable prepaid recurring cycles. Budget and monthly traffic must match the same quoted plan. Source records remain third-party reports, not verified provider prices. New watchlists start empty; explicitly saved local favorites are preserved.
 
 Run normalization tests: `node tests/filters.test.cjs`.
+
+### Operating history and evidence indicators
+
+Operating years are approximate year differences from reported founding dates, not confirmed launch dates. When reported years disagree, show the range and use the latest year for conservative ranking. In each CNY price band, benchmark candidates have at least five estimated years, at least two directory sources, and an age in the top quarter among at least four price-comparable providers with year evidence (ties included). This is a candidate screen, not independently confirmed market leadership. The recommendation index is a transparent evidence score: up to 40 history points (5/year, capped), 30 source-count points (10/source, capped), 20 price points (15 for multi-period equivalents), 10 for known plan traffic. No score without a reported year and comparable price; speed, uptime, and security are not measured.
+
+Run evidence tests: `node tests/quality.test.cjs`.
