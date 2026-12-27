@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-27T08:59:55+00:00",
+  "checkedAt": "2026-12-27T18:57:34+00:00",
   "sources": [
     {
       "name": "挂梯子",
       "url": "https://guatizi.com/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "2d11fc735c35f02768c7fb160e8a62d5aacecbf758e3e4fedbb8d6d898d80834",
-      "content_changed": false
+      "fingerprint": "9d7cb25b9a35f6d24b923e65d85048f2811f01eff3a8d8bd6a0b9b80355bead7",
+      "content_changed": true
     },
     {
       "name": "机场妈妈",
@@ -54,7 +54,7 @@
       "url": "https://tiziku.blog/nav/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "9fab6b60931e1e3ecf9eaec74a99eee1f7a98071d1e869da7b2288f722d9a044",
+      "fingerprint": "fe76da7af01e6ec4d7eff553a10a84fae09a535f3ae5d9ee1eacd4de9dbef076",
       "content_changed": true
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://jichangboke.cc/airports/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "682f7a97184ebb410f2713f2f5ae8f27d035ab09b3e207ce6b33fef20821d91c",
+      "fingerprint": "f0b7cf5bcc34004b1a6211347deae8d7cc42f2bd38d8becf20c2b4b502f87782",
       "content_changed": true
     },
     {
