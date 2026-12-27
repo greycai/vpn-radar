@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T18:57:20+00:00",
+  "checkedAt": "2026-12-27T08:59:55+00:00",
   "sources": [
     {
       "name": "挂梯子",
@@ -54,7 +54,7 @@
       "url": "https://tiziku.blog/nav/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "19ed80b6594583b97308e116ee33aba6a81ac25af920faf5e415faf860eedeab",
+      "fingerprint": "9fab6b60931e1e3ecf9eaec74a99eee1f7a98071d1e869da7b2288f722d9a044",
       "content_changed": true
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://jichangboke.cc/airports/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "a94cc2c1fd95bb2980d28e245ddfd1915f0ca8b3ccefacd3140731d41f29892a",
+      "fingerprint": "682f7a97184ebb410f2713f2f5ae8f27d035ab09b3e207ce6b33fef20821d91c",
       "content_changed": true
     },
     {
