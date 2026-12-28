@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T18:57:34+00:00",
+  "checkedAt": "2026-12-28T09:58:08+00:00",
   "sources": [
     {
       "name": "挂梯子",
@@ -7,7 +7,7 @@
       "status": "reachable",
       "http": 200,
       "fingerprint": "9d7cb25b9a35f6d24b923e65d85048f2811f01eff3a8d8bd6a0b9b80355bead7",
-      "content_changed": true
+      "content_changed": false
     },
     {
       "name": "机场妈妈",
@@ -54,7 +54,7 @@
       "url": "https://tiziku.blog/nav/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "fe76da7af01e6ec4d7eff553a10a84fae09a535f3ae5d9ee1eacd4de9dbef076",
+      "fingerprint": "fdeeb0f90da0e10c231905b17e92a98b0ebe3984e77f0679e12e12f50242c86d",
       "content_changed": true
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://jichangboke.cc/airports/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "f0b7cf5bcc34004b1a6211347deae8d7cc42f2bd38d8becf20c2b4b502f87782",
+      "fingerprint": "1f69ec4ed250d46a788225e5c3d70404a5338dfc0284c1bbdc082fbfddd23bab",
       "content_changed": true
     },
     {
@@ -86,8 +86,8 @@
       "url": "https://jichangtuijian1.com/pianyijichang/ouonetwork",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "b9535fc94dff08d25fff3e81dabf1671ab0577490b51e770510e9e61214ecbe5",
-      "content_changed": false
+      "fingerprint": "d2c7f1e17264fadb6c003c69cf49434f4eac4249478ac8021e3ebf435dc1c5a2",
+      "content_changed": true
     },
     {
       "name": "机场精选",
