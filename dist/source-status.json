@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-28T23:52:06+00:00",
+  "checkedAt": "2026-12-29T09:45:33+00:00",
   "sources": [
     {
       "name": "挂梯子",
       "url": "https://guatizi.com/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "39c05ea34b651a1ea98f2f4edd0dd20277443a2b11735865cc4442bc5143ff9b",
+      "fingerprint": "a900aa2e9d8af813cc2a1e44f0c25779664a7ab84cfa617f91fabd4f8f93ac34",
       "content_changed": true
     },
     {
@@ -54,7 +54,7 @@
       "url": "https://tiziku.blog/nav/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "469cee01ad55305f3111b9d49b1f256ebb0ea48c54a05b726944ac4906e42fe6",
+      "fingerprint": "015320b2c3085f57d0a4cdbeb7186f36f44cabd39ac1559e67d80ef0f05e743b",
       "content_changed": true
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://jichangboke.cc/airports/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "b4c9b824d1b3367364533a348b3ca18e3af44024c15c10785b02c68ebad1bef1",
+      "fingerprint": "961bfbfe9ee8e0a83e3874f4eb18f25f1cc47c280492e94a1e19ed6aac48ff4b",
       "content_changed": true
     },
     {
