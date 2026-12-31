@@ -39,8 +39,10 @@
       components={history:Math.min(20,h.minAge*4),stability:e.stability*7,network:e.network*5,compatibility:(e.compat?5:0)+(e.regions?5:0),value:5+(e.flexibility?5:0)};
       score=Object.values(components).reduce((a,b)=>a+b,0);
     }
+    const priorScore=score, pendingReview=item.riskReview?.status==='pending';
+    if(pendingReview)score=null;
     const qualityBenchmark=Boolean(score!==null&&h.minAge>=5&&e.stability>=4&&e.network>=4);
-    return {history:h,band,peerCount:peers.length,rank,benchmark,score,evidenceScore,components,qualityBenchmark,assessment:e?.basis||null};
+    return {history:h,band,peerCount:peers.length,rank,benchmark,score,priorScore,pendingReview,evidenceScore,components,qualityBenchmark,assessment:e?.basis||null};
 
   }
   const api={bands,tier,history,peerGroups,assess};
