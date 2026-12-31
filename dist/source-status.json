@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T20:49:04+00:00",
+  "checkedAt": "2026-12-31T09:37:02+00:00",
   "sources": [
     {
       "name": "挂梯子",
@@ -54,7 +54,7 @@
       "url": "https://tiziku.blog/nav/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "9752821917706bb6f49e3c4969b84e865a26c2800922f7481bf98b38ebf3812d",
+      "fingerprint": "aad7886963de90945b1063e10eec16a9d046c2ef26c88a276b408020d68efd93",
       "content_changed": true
     },
     {
@@ -78,7 +78,7 @@
       "url": "https://jichangboke.cc/airports/",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "c476db878ea7ecb623f1a3bf4fadd925190769dcea78136b875b937a4036a2d6",
+      "fingerprint": "03b6eb55545e3c8786443dd15e847d5972fd485623d74951da2c6e6dc0ac1dfd",
       "content_changed": true
     },
     {
@@ -86,8 +86,8 @@
       "url": "https://jichangtuijian1.com/pianyijichang/ouonetwork",
       "status": "reachable",
       "http": 200,
-      "fingerprint": "a6855d70489d040741293d4953400acaa54f5b8418ac4bc2effbfac10a2c52d7",
-      "content_changed": false
+      "fingerprint": "2e8292754dcb68257e174ae8ba4943c0c3d77d411f111270349628308c79d7dd",
+      "content_changed": true
     },
     {
       "name": "机场精选",
