@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-31",
   "directories": [
     {
       "name": "挂梯子",
@@ -367,11 +367,12 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "多运营商历史测速与9月记录、正面用户体验；有维护及局部异常反馈，缺乏最新连续监控。性能评级基于公开样本，非站方实测。"
+          "basis": "多运营商历史测速与9月记录、正面用户体验；有维护及局部异常反馈，缺乏最新连续监控。性能评级基于公开样本，非站方实测。",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "11",
           "运营起始年份": "2023；2023 年 9 月",
@@ -476,7 +477,7 @@
         "老牌"
       ],
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "official": "https://mojie.com",
         "officialNote": "用户此前提供；本次公开抓取未能访问，官方频道亦列过多个镜像；避免使用未经核实的相似域名。",
         "userReview": "用户实际体验：效果较好、性价比较高。",
@@ -557,6 +558,10 @@
         ],
         "facts": [
           [
+            "本轮情报复核",
+            "12月28日第三方核对9档套餐，原报价和评价口径一致；稳定及性能分维持。"
+          ],
+          [
             "计费方式",
             "一次性流量包；没有固定月付。可按预计用量估算月消费，但不是包月。"
           ],
@@ -601,13 +606,14 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "用户体验正面，但第三方单轮测试部分超时，缺乏长期和晚间实测；不因低价直接赋予高稳定性分。"
+          "basis": "用户体验正面，但第三方单轮测试部分超时，缺乏长期和晚间实测；不因低价直接赋予高稳定性分。；本轮复核：12月28日第三方核对9档套餐，原报价和评价口径一致；稳定及性能分维持。",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "8",
+          "来源数量": "9",
           "运营起始年份": "2020 年；2021",
           "套餐报价": "¥19.9 · 130GB 不限时；¥1 · 1GB 不限时（体验）",
           "线路": "中转 / 直连",
@@ -785,11 +791,12 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "公开第三方实测的保守评估；9月20日美国测速为111.92Mbps；12月一则充值未到账反馈未独立核实，测评方暂停推荐。兼容状态与早期测评有变化。；证据：https://vpsknow.com/reviews/airports/feimaoyun-airport-review/；https://jichangl.world/airport/feimaoyun/；https://jcshare.click/reviews/flycat/"
+          "basis": "公开第三方实测的保守评估；9月20日美国测速为111.92Mbps；12月一则充值未到账反馈未独立核实，测评方暂停推荐。兼容状态与早期测评有变化。；证据：https://vpsknow.com/reviews/airports/feimaoyun-airport-review/；https://jichangl.world/airport/feimaoyun/；https://jcshare.click/reviews/flycat/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "12",
           "运营起始年份": "2023",
@@ -984,11 +991,12 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "历史正面测试与较新负面复测冲突，取保守分档；https://fanfanqiang.net/reviews/guangsuyun/ 与 https://vpsknow.com/reviews/airports/guangsu-airport-review/"
+          "basis": "历史正面测试与较新负面复测冲突，取保守分档；https://fanfanqiang.net/reviews/guangsuyun/ 与 https://vpsknow.com/reviews/airports/guangsu-airport-review/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "11",
           "运营起始年份": "2020",
@@ -1095,7 +1103,7 @@
       ],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "10",
           "运营起始年份": "2025；2023",
@@ -1151,7 +1159,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "https://jichangwall.com/compare/weitu-vs-wuyou/、https://jichangv.world/jichang/weituyun/：两次不同日期节点测试，缺少晚高峰样本。原始公开资料核对，非本站亲测。"
+          "basis": "https://jichangwall.com/compare/weitu-vs-wuyou/、https://jichangv.world/jichang/weituyun/：两次不同日期节点测试，缺少晚高峰样本。原始公开资料核对，非本站亲测。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -1241,7 +1250,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "9",
           "运营起始年份": "2025；2025 年；2023",
@@ -1376,7 +1385,7 @@
       ],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "10",
           "运营起始年份": "2020；2020 年",
@@ -1423,7 +1432,8 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "两期测试显示热门地区正面但异常节点存在；https://www.clashpilot.net/brands/xingdaomeng/；https://jichangdao.co/airports/xingdaomeng/"
+          "basis": "两期测试显示热门地区正面但异常节点存在；https://www.clashpilot.net/brands/xingdaomeng/；https://jichangdao.co/airports/xingdaomeng/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -1437,7 +1447,7 @@
           "source": "VPSKnow · 第三方目录下架记录",
           "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md",
           "date": "2026-12-30",
-          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。现有档案和评分暂保留。"
+          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。历史档案保留；当前推荐状态标记待核。"
         },
         {
           "source": "机场妈妈",
@@ -1500,9 +1510,9 @@
       "tags": [],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "7",
+          "来源数量": "8",
           "运营起始年份": "2026",
           "套餐报价": "¥25 / 月 · 150GB；¥25 / 月 · 150GB / 月；月付 ¥25 / 150GB；年付小包 ¥98 / 年（60GB/月）；另有其他来源记录",
           "线路": "专线；IEPL",
@@ -1516,8 +1526,15 @@
         },
         "missing": [
           "独立测速与长期稳定性证据",
+          "当前运营状态及下架原因",
           "本站实际节点测试"
         ]
+      },
+      "riskReview": {
+        "status": "pending",
+        "date": "2026-12-31",
+        "reason": "2026-12-30第三方目录列入下架名单；原因及服务实际状态待核。历史档案保留，暂不作当前主力推荐。",
+        "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md"
       }
     },
     {
@@ -1529,7 +1546,7 @@
           "source": "VPSKnow · 第三方目录下架记录",
           "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md",
           "date": "2026-12-30",
-          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。现有档案和评分暂保留。"
+          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。历史档案保留；当前推荐状态标记待核。"
         },
         {
           "source": "机场妈妈",
@@ -1614,7 +1631,7 @@
       "tags": [],
       "compat": "资料称仅官方",
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "珠海联通5Gbps后端白天63节点测试，常见地区表现较好，少数冷门节点极慢；另有10月上海电信同日昼夜测试，香港289→187Mbps，不代表持续稳定。",
         "facts": [
           [
@@ -1664,13 +1681,14 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "公开第三方实测的保守评估；珠海联通5Gbps后端白天63节点测试，常见地区表现较好，少数冷门节点极慢；另有10月上海电信同日昼夜测试，香港289→187Mbps，不代表持续稳定。；证据：https://jichangnb.world/reviews/in-depth/ermaoyun；https://jichangl.world/airport/ermaoyun/；https://jichangu.wiki/ceping/ermaoyun/"
+          "basis": "公开第三方实测的保守评估；珠海联通5Gbps后端白天63节点测试，常见地区表现较好，少数冷门节点极慢；另有10月上海电信同日昼夜测试，香港289→187Mbps，不代表持续稳定。；证据：https://jichangnb.world/reviews/in-depth/ermaoyun；https://jichangl.world/airport/ermaoyun/；https://jichangu.wiki/ceping/ermaoyun/；12月30日第三方目录下架记录待核，历史质量评分暂不作当前推荐。",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "10",
+          "来源数量": "11",
           "运营起始年份": "2022；2024 年 4 月；2023",
           "套餐报价": "¥20 / 月 · 130GB；¥20 / 月 · 130GB / 月；¥89 / 年 · 每月 60GB；另有其他来源记录",
           "线路": "专线 + 中转；IEPL；IEPL 专线",
@@ -1683,8 +1701,15 @@
           "计费周期": "月付 / 年付"
         },
         "missing": [
+          "当前运营状态及下架原因",
           "本站实际节点测试"
         ]
+      },
+      "riskReview": {
+        "status": "pending",
+        "date": "2026-12-31",
+        "reason": "2026-12-30第三方目录列入下架名单；原因及服务实际状态待核。历史档案保留，暂不作当前主力推荐。",
+        "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md"
       }
     },
     {
@@ -1774,7 +1799,7 @@
       "tags": [],
       "compat": "冲突",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "9",
           "运营起始年份": "2023；未公开（第三方称运营约 3 年）",
@@ -1825,7 +1850,8 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "仅可用一组明确家宽样本，峰值报告口径重复；https://jichangdao.co/airports/yuzhouyun/；https://jichangwan.homes/reviews/yuzhouyun-review/"
+          "basis": "仅可用一组明确家宽样本，峰值报告口径重复；https://jichangdao.co/airports/yuzhouyun/；https://jichangwan.homes/reviews/yuzhouyun-review/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -1909,7 +1935,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "9",
           "运营起始年份": "2022",
@@ -2015,7 +2041,7 @@
       "tags": [],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "6",
           "运营起始年份": "2024",
@@ -2097,7 +2123,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "7",
           "运营起始年份": "2025",
@@ -2140,7 +2166,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "单日测速缺长期可用率；https://jichangl.world/airport/guangnianti/"
+          "basis": "单日测速缺长期可用率；https://jichangl.world/airport/guangnianti/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -2215,7 +2242,7 @@
       "tags": [],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "8",
           "运营起始年份": "2026",
@@ -2271,7 +2298,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/：反复节点和下载下降、网页成功率波动。原始公开资料核对，非本站亲测。"
+          "basis": "https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/：反复节点和下载下降、网页成功率波动。原始公开资料核对，非本站亲测。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -2381,11 +2409,12 @@
           "compat": false,
           "regions": false,
           "flexibility": false,
-          "basis": "公开第三方实测的保守评估；9月记录全节点超时；10月8日一次复测恢复并达到116.69Mbps，但长期稳定未补足，12月测评方暂停推荐；不认定跑路。；证据：https://vpsknow.com/reviews/airports/kexinyun-airport-review/"
+          "basis": "公开第三方实测的保守评估；9月记录全节点超时；10月8日一次复测恢复并达到116.69Mbps，但长期稳定未补足，12月测评方暂停推荐；不认定跑路。；证据：https://vpsknow.com/reviews/airports/kexinyun-airport-review/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "7",
           "运营起始年份": "2024",
@@ -2474,7 +2503,7 @@
       "tags": [],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "8",
           "运营起始年份": "2023；2023 年底",
@@ -2588,7 +2617,7 @@
       ],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "6",
           "运营起始年份": "2024",
@@ -2680,7 +2709,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "7",
           "运营起始年份": "2024",
@@ -2849,11 +2878,12 @@
           "compat": true,
           "regions": true,
           "flexibility": false,
-          "basis": "11月真实地区数据不均，10月报告存在内部口径冲突，谨慎分档；https://haojichang.com/reports/ssrdog-cloud/"
+          "basis": "11月真实地区数据不均，10月报告存在内部口径冲突，谨慎分档；https://haojichang.com/reports/ssrdog-cloud/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "9",
           "运营起始年份": "2022；2022 年",
@@ -2935,7 +2965,7 @@
       "tags": [],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "7",
           "运营起始年份": "2023",
@@ -2987,7 +3017,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "https://www.rocketnode.org/reviews/u1s1/、https://jichangl.world/airport/u1s1/：不同日期样本证实地区差异，未承诺长期稳定。原始公开资料核对，非本站亲测。"
+          "basis": "https://www.rocketnode.org/reviews/u1s1/、https://jichangl.world/airport/u1s1/：不同日期样本证实地区差异，未承诺长期稳定。原始公开资料核对，非本站亲测。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -3038,7 +3069,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "运营起始年份": "2023",
@@ -3152,12 +3183,13 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "两来源混合偏负；https://vpsknow.com/reviews/airports/；https://jichangs.world/airport/sujie/"
+          "basis": "两来源混合偏负；https://vpsknow.com/reviews/airports/；https://jichangs.world/airport/sujie/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "7",
           "运营起始年份": "2024",
@@ -3216,7 +3248,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2025；2026 年",
@@ -3277,7 +3309,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "套餐报价": "月付 ¥25 起；年付 ¥96（60GB/月）；¥25/月；8 元/月起（年付 96 元，每月 60GB）；另有其他来源记录",
@@ -3368,9 +3400,13 @@
       ],
       "compat": "待核实",
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "跨期第三方测试充足，国内测活和吞吐仍有限，线路体验随节点和接入方式变化。",
         "facts": [
+          [
+            "本轮情报复核",
+            "12月30日新目录列¥50/月起，实际套餐、流量待核，维持原质量分。"
+          ],
           [
             "最新测试",
             "12月23–24日，国内NAS与16节点抽检"
@@ -3406,14 +3442,15 @@
           "compat": true,
           "regions": true,
           "flexibility": false,
-          "basis": "12月多轮实际结果有优有劣，国内测活不足；https://vpsknow.com/reviews/airports/mesl-airport-review/；https://haojichang.com/mesl/"
+          "basis": "12月多轮实际结果有优有劣，国内测活不足；https://vpsknow.com/reviews/airports/mesl-airport-review/；https://haojichang.com/mesl/；本轮复核：12月30日新目录列¥50/月起，实际套餐、流量待核，维持原质量分。",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "7",
+          "来源数量": "8",
           "运营起始年份": "2022；2022 年",
           "套餐报价": "¥50 / 月 · 200GB；¥50 / 月 · 200GB / 月；¥155 / 年 · 每月 50GB；另有其他来源记录",
           "线路": "BGP / IEPL / IPLC；专线",
@@ -3521,7 +3558,7 @@
       ],
       "compat": "待核实",
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "official": "https://wgetcloud.org",
         "officialNote": "品牌帮助中心列出；wgetcloud.ltd 公开跳转可访问品牌首页。",
         "userReview": "用户将 WgetCloud 视为老牌机场标杆；此为用户判断，不冒充亲测。",
@@ -3578,6 +3615,10 @@
         ],
         "facts": [
           [
+            "本轮情报复核",
+            "12月26日新资料交叉核对三档配置；非新实测，历史质量分不变。"
+          ],
+          [
             "线路",
             "第三方11月实测样本为腾讯云深圳 BGP 入口、独立落地；具体 IPLC/IEPL 未独立核验。"
           ],
@@ -3614,13 +3655,14 @@
           "compat": true,
           "regions": true,
           "flexibility": false,
-          "basis": "跨季度、超过20天的第三方观察与同源早晚测速支持高稳定性；局部节点波动、单一测试者及专线类型未证实，未给满分。"
+          "basis": "跨季度、超过20天的第三方观察与同源早晚测速支持高稳定性；局部节点波动、单一测试者及专线类型未证实，未给满分。；本轮复核：12月26日新资料交叉核对三档配置；非新实测，历史质量分不变。",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "9",
+          "来源数量": "10",
           "运营起始年份": "2021；2021 年",
           "套餐报价": "¥357 / 季 · 230GB / 月；¥1188 / 年 · 280GB / 月",
           "线路": "BGP 中转；专线产品（具体 IPLC/IEPL 未核）；专线；专线 + 中转",
@@ -3756,7 +3798,7 @@
         ]
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "运营起始年份": "2024；2024 年",
@@ -3896,11 +3938,12 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "首测混合表现且后续仍有恢复观察资料，https://vpsknow.com/reviews/airports/；https://jichangk.com/review/fastlink/"
+          "basis": "首测混合表现且后续仍有恢复观察资料，https://vpsknow.com/reviews/airports/；https://jichangk.com/review/fastlink/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "6",
           "运营起始年份": "2019；2019 – 2022 年（各来源说法不一）",
@@ -3975,7 +4018,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "6",
           "运营起始年份": "2022；2022 年",
@@ -4035,7 +4078,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "https://kerrynotes.com/airport-review-2026-08-24/、https://github.com/limbopro/Paolujichang/issues/317、https://github.com/limbopro/jichangtuijian/issues/5：单次基线尚可，但跨月份用户反馈不佳。原始公开资料核对，非本站亲测。"
+          "basis": "https://kerrynotes.com/airport-review-2026-08-24/、https://github.com/limbopro/Paolujichang/issues/317、https://github.com/limbopro/jichangtuijian/issues/5：单次基线尚可，但跨月份用户反馈不佳。原始公开资料核对，非本站亲测。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -4125,12 +4169,13 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "公开第三方实测的保守评估；一个月8轮测试，多数晚间；普通节点连通率97.1%–100%，常见晚间中位速度93–211Mbps，但8月5日香港入口大幅衰减。；证据：https://kerrynotes.com/nexitally-review/；https://jichangmom.mom/reviews/nexitally/"
+          "basis": "公开第三方实测的保守评估；一个月8轮测试，多数晚间；普通节点连通率97.1%–100%，常见晚间中位速度93–211Mbps，但8月5日香港入口大幅衰减。；证据：https://kerrynotes.com/nexitally-review/；https://jichangmom.mom/reviews/nexitally/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2017；2017 年",
@@ -4184,7 +4229,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "运营起始年份": "2020 年",
@@ -4257,7 +4302,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "6",
           "运营起始年份": "2024",
@@ -4317,7 +4362,8 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "https://kerrynotes.com/airport-review-2026-08/、https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/：故障后连续两次恢复，速度与访问优秀；但样本时间有限。原始公开资料核对，非本站亲测。"
+          "basis": "https://kerrynotes.com/airport-review-2026-08/、https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/：故障后连续两次恢复，速度与访问优秀；但样本时间有限。原始公开资料核对，非本站亲测。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -4435,11 +4481,12 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "公开第三方实测的保守评估；8月美国节点4K测速偏低并有丢帧；10月另源单日昼夜测速表现较好，两源不一致，售后和长期稳定仍待核验。；证据：https://vpsknow.com/reviews/airports/tntcloud-airport-review/；https://www.jichangs.world/airport/tntcloud/"
+          "basis": "公开第三方实测的保守评估；8月美国节点4K测速偏低并有丢帧；10月另源单日昼夜测速表现较好，两源不一致，售后和长期稳定仍待核验。；证据：https://vpsknow.com/reviews/airports/tntcloud-airport-review/；https://www.jichangs.world/airport/tntcloud/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "运营起始年份": "2024；2024 年",
@@ -4498,7 +4545,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "套餐报价": "¥23/月；¥19.99 120GB / 月",
@@ -4545,7 +4592,8 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "8月与10月两组测试都具局限；https://clashlab.pro/reviews/dalaoyun/；https://jichangl.world/airport/dalaoyun/"
+          "basis": "8月与10月两组测试都具局限；https://clashlab.pro/reviews/dalaoyun/；https://jichangl.world/airport/dalaoyun/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -4608,7 +4656,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "6",
           "运营起始年份": "2022；2022 年",
@@ -4668,7 +4716,8 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "https://haojichang.com/reports/youtu/、https://haojichang.com/youtu/：不同网络与地区结果差异大，未有同网络晚高峰持续记录。原始公开资料核对，非本站亲测。"
+          "basis": "https://haojichang.com/reports/youtu/、https://haojichang.com/youtu/：不同网络与地区结果差异大，未有同网络晚高峰持续记录。原始公开资料核对，非本站亲测。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -4700,7 +4749,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "套餐报价": "¥25/月；¥25 125GB / 月",
@@ -4757,7 +4806,7 @@
       ],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "套餐报价": "¥30起 / 月",
@@ -4811,7 +4860,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "套餐报价": "¥20 / 月 · 100GB；¥20 / 月 · 100GB / 月；¥99 / 年 · 每月 70GB；另有其他来源记录",
@@ -4875,7 +4924,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2023；2023 年",
@@ -4926,7 +4975,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "公开第三方实测的保守评估；节点连通表现好但网页访问分化；主力节点64/64，网页成功70.7%，新加坡Google和YouTube请求整组失败。；证据：https://kerrynotes.com/airport-review-2026-9-2/"
+          "basis": "公开第三方实测的保守评估；节点连通表现好但网页访问分化；主力节点64/64，网页成功70.7%，新加坡Google和YouTube请求整组失败。；证据：https://kerrynotes.com/airport-review-2026-9-2/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -4974,7 +5024,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2023；2024 年",
@@ -5051,7 +5101,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "单日抽测表现有差异；https://xinghewall.cc/posts/airport-ranking-2026-october/"
+          "basis": "单日抽测表现有差异；https://xinghewall.cc/posts/airport-ranking-2026-october/",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -5092,7 +5143,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "运营起始年份": "2025；未公开（资料称为老牌机场的分站）",
@@ -5145,7 +5196,7 @@
       "tags": [],
       "compat": "资料称仅官方",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "套餐报价": "¥24/月；9.08 元/月起（年付 109 元，每月 80GB）；¥24 144GB / 月",
@@ -5281,11 +5332,12 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "相隔八个月两个来源积极样本但没有持续可用率；https://jichangblog.com/?p=94；https://xinghewall.cc/posts/cheap-and-good-airport-recommendations/"
+          "basis": "相隔八个月两个来源积极样本但没有持续可用率；https://jichangblog.com/?p=94；https://xinghewall.cc/posts/cheap-and-good-airport-recommendations/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "运营起始年份": "2019；2021 年",
@@ -5332,7 +5384,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "套餐报价": "¥25/月；¥25 150GB / 月",
@@ -5456,7 +5508,7 @@
         ]
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "运营起始年份": "2022；2022 – 2023 年（各来源说法不一）",
@@ -5544,12 +5596,13 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "单日白天晚间及独立用户双网样本，长期不足；https://echoccc.online/posts/airport-review/；https://jichangl.world/airport/amytelecom/"
+          "basis": "单日白天晚间及独立用户双网样本，长期不足；https://echoccc.online/posts/airport-review/；https://jichangl.world/airport/amytelecom/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "套餐报价": "¥57.75 / 月 · 300GB；¥57.75 / 月 · 300GB / 月；¥273 / 年 · 每月 50GB",
@@ -5598,7 +5651,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2023",
@@ -5654,7 +5707,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "运营起始年份": "2023",
@@ -5764,12 +5817,13 @@
           "compat": true,
           "regions": true,
           "flexibility": false,
-          "basis": "11月2日单晚多项截图，不能证明长期；https://vpsknow.com/reviews/airports/bitz-net-airport-review/"
+          "basis": "11月2日单晚多项截图，不能证明长期；https://vpsknow.com/reviews/airports/bitz-net-airport-review/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "套餐报价": "¥69.99 / 季 · 80GB / 月；¥119.99 / 季 · 400GB / 月",
@@ -5795,6 +5849,12 @@
         "COCODUCK 小黄鸭"
       ],
       "records": [
+        {
+          "source": "测机场 · 最新用户样本",
+          "url": "https://cejichang.com/airports/cocoduck",
+          "date": "2026-12-30",
+          "note": "47次用户检测、31个网络、2245节点样本，存活率97%、海外延迟p50 155ms，末次48/48在线；3次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+        },
         {
           "source": "机场妈妈",
           "url": "https://jichangmom.mom/reviews/cocoduck/",
@@ -5825,9 +5885,9 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "3",
+          "来源数量": "4",
           "运营起始年份": "2023",
           "套餐报价": "¥15 / 月 · 150GB；¥15 / 月 · 150GB / 月；¥77 / 年 · 每月 77GB",
           "线路": "中转 / 直连",
@@ -5844,9 +5904,13 @@
         ]
       },
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "近末次检测前30天：节点存活率 96%，抽测下载速度中位 62.5 Mbps，海外延迟中位 157 ms。2026/12/26 03:42:39 · 完成 · 保存 48 个节点结果，48 个在线。 东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
         "facts": [
+          [
+            "最新第三方样本",
+            "2026-12-30：47次用户检测、31个网络、2245节点样本，存活率97%、海外延迟p50 155ms，末次48/48在线；3次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+          ],
           [
             "最近检测",
             "2026/12/26 03:42:39 · 完成 · 保存 48 个节点结果，48 个在线。"
@@ -5897,7 +5961,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/cocoduck：近末次检测前30天：节点存活率 96%，抽测下载速度中位 62.5 Mbps，海外延迟中位 157 ms。2026/12/26 03:42:39 · 完成 · 保存 48 个节点结果，48 个在线。；2026/12/26 03:42:39 48/48；2026/12/21 18:31:28 44/49；2026/12/19 16:16:27 1/1；2026/12/19 01:35:07 49/49。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/cocoduck：近末次检测前30天：节点存活率 96%，抽测下载速度中位 62.5 Mbps，海外延迟中位 157 ms。2026/12/26 03:42:39 · 完成 · 保存 48 个节点结果，48 个在线。；2026/12/26 03:42:39 48/48；2026/12/21 18:31:28 44/49；2026/12/19 16:16:27 1/1；2026/12/19 01:35:07 49/49。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。；2026-12-30：维持稳定性4、网络3；与旧样本总体一致。 证据 https://cejichang.com/airports/cocoduck",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -5932,7 +5997,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2022",
@@ -5979,7 +6044,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2023 年",
@@ -6033,7 +6098,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "运营起始年份": "2025",
@@ -6105,7 +6170,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "https://cejichang.com/airports/e-ix：近末次检测前30天：节点存活率 98%，抽测下载速度中位 83.0 Mbps，海外延迟中位 218 ms。2026/11/14 14:18:13 · 完成 · 保存 50 个节点结果，49 个在线。；2026/11/14 14:18:13 49/50；2026/11/11 23:03:15 50/50；2026/10/30 18:08:15 47/50；2026/10/30 18:06:18 47/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/e-ix：近末次检测前30天：节点存活率 98%，抽测下载速度中位 83.0 Mbps，海外延迟中位 218 ms。2026/11/14 14:18:13 · 完成 · 保存 50 个节点结果，49 个在线。；2026/11/14 14:18:13 49/50；2026/11/11 23:03:15 50/50；2026/10/30 18:08:15 47/50；2026/10/30 18:06:18 47/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -6137,7 +6203,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2020 – 2021 年",
@@ -6252,11 +6318,12 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "跨月反馈显示波动且双网有实测；https://guatizi.com/sites/94.html/；https://echoccc.online/posts/airport-review/"
+          "basis": "跨月反馈显示波动且双网有实测；https://guatizi.com/sites/94.html/；https://echoccc.online/posts/airport-review/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "运营起始年份": "2020 年；2021",
@@ -6323,7 +6390,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "套餐报价": "¥29 / 月 · 500GB；¥29 / 月 · 500GB / 月",
@@ -6407,7 +6474,8 @@
           "compat": false,
           "regions": false,
           "flexibility": true,
-          "basis": "https://cejichang.com/airports/glados：近末次检测前30天：节点存活率 90%，抽测下载速度中位 94.0 Mbps，海外延迟中位 37 ms。2026/12/26 11:58:44 · 完成 · 保存 41 个节点结果，7 个在线。；2026/12/26 11:58:44 7/41；2026/12/26 00:26:39 1/41；2026/12/24 17:01:00 50/50；2026/12/22 02:52:18 39/41。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。 此外 https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/ 报告下载波动大；12月26日两次1/41、7/41在线。"
+          "basis": "https://cejichang.com/airports/glados：近末次检测前30天：节点存活率 90%，抽测下载速度中位 94.0 Mbps，海外延迟中位 37 ms。2026/12/26 11:58:44 · 完成 · 保存 41 个节点结果，7 个在线。；2026/12/26 11:58:44 7/41；2026/12/26 00:26:39 1/41；2026/12/24 17:01:00 50/50；2026/12/22 02:52:18 39/41。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。 此外 https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/ 报告下载波动大；12月26日两次1/41、7/41在线。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -6446,7 +6514,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "运营起始年份": "2020 年",
@@ -6522,7 +6590,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2025",
@@ -6571,7 +6639,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2022",
@@ -6627,7 +6695,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "运营起始年份": "2018 年",
@@ -6724,7 +6792,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2022",
@@ -6801,7 +6869,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2017 年",
@@ -6856,7 +6924,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "运营起始年份": "2023",
@@ -6943,7 +7011,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2025",
@@ -7057,7 +7125,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "5",
           "运营起始年份": "2022 年",
@@ -7113,7 +7181,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/：两次节点状态较佳但网页质量一般，新加坡弱。原始公开资料核对，非本站亲测。"
+          "basis": "https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/：两次节点状态较佳但网页质量一般，新加坡弱。原始公开资料核对，非本站亲测。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -7167,9 +7236,13 @@
       "tags": [],
       "compat": "待核实",
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "9月及12月复测；全量230节点晚高峰133/230可用，选取的国内5节点真浏览器全通；高倍率占比、海外限制和部分客户端兼容问题影响性价比。",
         "facts": [
+          [
+            "本轮情报复核",
+            "12月30日目录仍列¥114/月500GB，未产生新的稳定性证据，维持分档。"
+          ],
           [
             "价格",
             "¥114/月500GB；¥162/年共200GB（非月额度）"
@@ -7221,13 +7294,14 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "公开第三方实测的保守评估；9月及12月复测；全量230节点晚高峰133/230可用，选取的国内5节点真浏览器全通；高倍率占比、海外限制和部分客户端兼容问题影响性价比。；证据：https://vpsknow.com/reviews/airports/tag-airport-review/；https://github.com/xiaoming2028/PAC/blob/main/README.md"
+          "basis": "公开第三方实测的保守评估；9月及12月复测；全量230节点晚高峰133/230可用，选取的国内5节点真浏览器全通；高倍率占比、海外限制和部分客户端兼容问题影响性价比。；证据：https://vpsknow.com/reviews/airports/tag-airport-review/；https://github.com/xiaoming2028/PAC/blob/main/README.md；本轮复核：12月30日目录仍列¥114/月500GB，未产生新的稳定性证据，维持分档。",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "4",
+          "来源数量": "5",
           "运营起始年份": "2018；2016 年（另有资料写 2018 年）",
           "套餐报价": "¥162 / 年；¥185 / 季 · 250GB / 月；季付 ¥176 – 185（250GB/月）；年付小包约 ¥154 / 年；另有其他来源记录",
           "线路": "专线",
@@ -7271,7 +7345,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2021",
@@ -7296,6 +7370,12 @@
       "name": "XFLTD 养鸡场",
       "aliases": [],
       "records": [
+        {
+          "source": "测机场 · 最新用户样本",
+          "url": "https://cejichang.com/airports/xfltd",
+          "date": "2026-12-27",
+          "note": "10次用户检测、380节点样本、存活率13%、延迟p50 222ms；末次3个全不通，65次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+        },
         {
           "source": "机场妈妈",
           "url": "https://jichangmom.mom/reviews/xfltd/",
@@ -7332,9 +7412,9 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "4",
+          "来源数量": "5",
           "运营起始年份": "2019",
           "套餐报价": "¥7 / 月 · 150GB；¥12 / 月 · 300GB / 月",
           "线路": "专线 + 中转",
@@ -7351,9 +7431,13 @@
         ]
       },
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "近末次检测前30天：节点存活率 13%，抽测下载速度中位 1.3 Mbps，海外延迟中位 222 ms。2026/12/26 13:35:11 · 完成 · 保存 3 个节点结果，0 个在线。 东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
         "facts": [
+          [
+            "最新第三方样本",
+            "2026-12-27：10次用户检测、380节点样本、存活率13%、延迟p50 222ms；末次3个全不通，65次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+          ],
           [
             "最近检测",
             "2026/12/26 13:35:11 · 完成 · 保存 3 个节点结果，0 个在线。"
@@ -7399,12 +7483,13 @@
         ],
         "plans": [],
         "evaluation": {
-          "stability": 1,
+          "stability": 0,
           "network": 1,
           "compat": false,
           "regions": false,
           "flexibility": true,
-          "basis": "https://cejichang.com/airports/xfltd：近末次检测前30天：节点存活率 13%，抽测下载速度中位 1.3 Mbps，海外延迟中位 222 ms。2026/12/26 13:35:11 · 完成 · 保存 3 个节点结果，0 个在线。；具体检测记录见原页。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/xfltd：近末次检测前30天：节点存活率 13%，抽测下载速度中位 1.3 Mbps，海外延迟中位 222 ms。2026/12/26 13:35:11 · 完成 · 保存 3 个节点结果，0 个在线。；具体检测记录见原页。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。；2026-12-27：多次严重异常且有效样本存活率仅13%，稳定性由1降到0；不能推断所有用户持续不可用。 证据 https://cejichang.com/airports/xfltd",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -7437,7 +7522,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2024",
@@ -7484,7 +7569,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2023 年",
@@ -7544,7 +7629,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2015",
@@ -7618,7 +7703,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥20 / 月 · 100GB；¥20 / 月 · 100GB / 月",
@@ -7670,7 +7755,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "套餐报价": "¥4 / 月 · 200GB；¥4 / 月 · 200GB / 月；月付 ¥4 / 200GB；¥13 / 1TB",
@@ -7738,7 +7823,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -7824,7 +7909,7 @@
         ]
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "套餐报价": "¥24/月；¥24 140GB / 月；¥8/月 · 60GB（历史）",
@@ -7873,7 +7958,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2018",
@@ -7917,7 +8002,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥30/月；¥30 150GB / 月",
@@ -7964,7 +8049,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2023 年 11 月",
@@ -8026,7 +8111,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2021",
@@ -8073,7 +8158,8 @@
           "compat": false,
           "regions": false,
           "flexibility": true,
-          "basis": "单次负面实测报告且其他测试站未测；https://jichangblog.com/reviews-gougoujiasu/"
+          "basis": "单次负面实测报告且其他测试站未测；https://jichangblog.com/reviews-gougoujiasu/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -8103,7 +8189,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥20 / 月 · 100GB；¥20 / 月 · 100GB / 月",
@@ -8150,7 +8236,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2025 年（另有资料写 2026 年）",
@@ -8276,11 +8362,12 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "8月及11月跨期第三方结果均有晚间性能下降；https://jichanglab.com/liangxinyun-2/；https://tiantiance.blog/jccp/8d44f47e83b1bd4fdf7aa0e5/"
+          "basis": "8月及11月跨期第三方结果均有晚间性能下降；https://jichanglab.com/liangxinyun-2/；https://tiantiance.blog/jccp/8d44f47e83b1bd4fdf7aa0e5/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2025 年 3 月；2025",
@@ -8325,7 +8412,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "月付 ¥1.5 / 100GB；¥2.99 / 500GB",
@@ -8370,7 +8457,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥20/月；8 元/月起（年付 96 元，每月 60GB）",
@@ -8433,7 +8520,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "4",
           "运营起始年份": "2025",
@@ -8480,7 +8567,8 @@
           "compat": false,
           "regions": false,
           "flexibility": false,
-          "basis": "3月单次测评，较早试用仅为参考；https://jichangblog.com/reviews-kukucloud/；https://kerrynotes.com/kukuyun-review/"
+          "basis": "3月单次测评，较早试用仅为参考；https://jichangblog.com/reviews-kukucloud/；https://kerrynotes.com/kukuyun-review/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -8511,7 +8599,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥19.9/月",
@@ -8556,7 +8644,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥24/月；8 元/月起（年付 96 元，每月 60GB）",
@@ -8601,7 +8689,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2024 年 3 月",
@@ -8637,7 +8725,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -8676,7 +8764,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -8714,7 +8802,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -8750,7 +8838,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -8787,7 +8875,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -8824,7 +8912,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -8861,7 +8949,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -8951,7 +9039,7 @@
         ]
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2026",
@@ -8989,7 +9077,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9025,7 +9113,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9061,7 +9149,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9097,7 +9185,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9134,7 +9222,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9173,7 +9261,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9209,7 +9297,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9246,7 +9334,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9283,7 +9371,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9320,7 +9408,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9356,7 +9444,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9467,11 +9555,12 @@
           "compat": true,
           "regions": true,
           "flexibility": true,
-          "basis": "公开第三方实测的保守评估；11月单晚复测服务可用并移出该测评方风险观察；历史1月中断与客服失联记录保留，不代表目前仍中断。；证据：https://vpsknow.com/reviews/airports/bywave-airport-review/"
+          "basis": "公开第三方实测的保守评估；11月单晚复测服务可用并移出该测评方风险观察；历史1月中断与客服失联记录保留，不代表目前仍中断。；证据：https://vpsknow.com/reviews/airports/bywave-airport-review/",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥30/月 · 150GB",
@@ -9506,7 +9595,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9543,7 +9632,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9579,7 +9668,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9615,7 +9704,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9652,7 +9741,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9690,7 +9779,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9726,7 +9815,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9763,7 +9852,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9800,7 +9889,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9837,7 +9926,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9876,7 +9965,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9914,7 +10003,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -9975,7 +10064,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3",
           "运营起始年份": "2021；2022",
@@ -10036,7 +10125,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10073,7 +10162,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10110,7 +10199,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10156,7 +10245,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2023",
@@ -10224,7 +10313,8 @@
           "compat": false,
           "regions": false,
           "flexibility": true,
-          "basis": "https://cejichang.com/airports/cyberguard：近30天有效报告仅1次，不能作当月汇总。2026/12/13 16:16:55 · 完成 · 保存 15 个节点结果，13 个在线。；2026/12/13 16:16:55 13/15；2026/10/27 21:06:08 9/13；2026/10/26 10:54:30 2/4；2026/10/13 09:26:34 10/13。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/cyberguard：近30天有效报告仅1次，不能作当月汇总。2026/12/13 16:16:55 · 完成 · 保存 15 个节点结果，13 个在线。；2026/12/13 16:16:55 13/15；2026/10/27 21:06:08 9/13；2026/10/26 10:54:30 2/4；2026/10/13 09:26:34 10/13。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -10252,7 +10342,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "AnyTLS/VLESS"
@@ -10315,7 +10405,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10354,7 +10444,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10390,7 +10480,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10426,7 +10516,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10463,7 +10553,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10501,7 +10591,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10537,7 +10627,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10575,7 +10665,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10611,7 +10701,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10648,7 +10738,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10685,7 +10775,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10732,7 +10822,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥20起 / 月；¥15/月 · 50GB（历史）",
@@ -10796,7 +10886,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2023",
@@ -10833,7 +10923,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10870,7 +10960,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10906,7 +10996,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10943,7 +11033,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -10980,7 +11070,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11016,7 +11106,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11053,7 +11143,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11089,7 +11179,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11126,7 +11216,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11169,7 +11259,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "hysteria2 5 anytls 2"
@@ -11241,7 +11331,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/flybit：近末次检测前30天：节点存活率 83%，抽测下载速度中位 43.7 Mbps，海外延迟中位 94 ms。2026/12/20 22:28:49 · 完成 · 保存 7 个节点结果，5 个在线。；2026/12/20 22:28:49 5/7；2026/12/20 15:05:25 5/7；2026/12/18 17:31:13 1/1；2026/12/18 17:22:46 1/1。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/flybit：近末次检测前30天：节点存活率 83%，抽测下载速度中位 43.7 Mbps，海外延迟中位 94 ms。2026/12/20 22:28:49 · 完成 · 保存 7 个节点结果，5 个在线。；2026/12/20 22:28:49 5/7；2026/12/20 15:05:25 5/7；2026/12/18 17:31:13 1/1；2026/12/18 17:22:46 1/1。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -11260,7 +11351,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11297,7 +11388,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11337,7 +11428,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11375,7 +11466,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11412,7 +11503,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11449,7 +11540,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11491,7 +11582,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2"
         },
@@ -11542,7 +11633,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "公开第三方实测的保守评估；节点连通较上期回升但实际速度仍很低；67/70可用，五个主力区中位都低于7Mbps。；证据：https://kerrynotes.com/airport-review-2026-9-2/"
+          "basis": "公开第三方实测的保守评估；节点连通较上期回升但实际速度仍很低；67/70可用，五个主力区中位都低于7Mbps。；证据：https://kerrynotes.com/airport-review-2026-9-2/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -11563,7 +11655,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11599,7 +11691,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11637,7 +11729,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11673,7 +11765,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11708,7 +11800,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11745,7 +11837,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11782,7 +11874,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11822,7 +11914,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2025",
@@ -11859,7 +11951,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11894,7 +11986,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11930,7 +12022,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -11966,7 +12058,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12004,7 +12096,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12030,6 +12122,12 @@
       "aliases": [],
       "records": [
         {
+          "source": "测机场 · 最新用户样本",
+          "url": "https://cejichang.com/airports/kitty-network",
+          "date": "2026-12-30",
+          "note": "42次用户检测、36网络、1176节点样本，存活率93%、延迟p50 85ms；末次22/28在线，1次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+        },
+        {
           "source": "挂梯子",
           "url": "https://guatizi.com/sites/1748.html"
         },
@@ -12048,9 +12146,9 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "2",
+          "来源数量": "3",
           "协议": "vless 28"
         },
         "missing": [
@@ -12067,9 +12165,13 @@
         ]
       },
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "近末次检测前30天：节点存活率 94%，抽测下载速度中位 105.6 Mbps，海外延迟中位 86 ms。2026/12/25 19:02:17 · 完成 · 保存 28 个节点结果，22 个在线。 东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
         "facts": [
+          [
+            "最新第三方样本",
+            "2026-12-30：42次用户检测、36网络、1176节点样本，存活率93%、延迟p50 85ms；末次22/28在线，1次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+          ],
           [
             "最近检测",
             "2026/12/25 19:02:17 · 完成 · 保存 28 个节点结果，22 个在线。"
@@ -12120,7 +12222,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/kitty-network：近末次检测前30天：节点存活率 94%，抽测下载速度中位 105.6 Mbps，海外延迟中位 86 ms。2026/12/25 19:02:17 · 完成 · 保存 28 个节点结果，22 个在线。；2026/12/25 19:02:17 22/28；2026/12/25 00:08:02 28/28；2026/12/21 11:26:25 26/28；2026/12/21 11:24:05 26/28。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/kitty-network：近末次检测前30天：节点存活率 94%，抽测下载速度中位 105.6 Mbps，海外延迟中位 86 ms。2026/12/25 19:02:17 · 完成 · 保存 28 个节点结果，22 个在线。；2026/12/25 19:02:17 22/28；2026/12/25 00:08:02 28/28；2026/12/21 11:26:25 26/28；2026/12/21 11:24:05 26/28。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。；2026-12-30：维持稳定性3、网络4；仍缺少国内连续实测。 证据 https://cejichang.com/airports/kitty-network",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -12141,7 +12244,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12180,7 +12283,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12217,7 +12320,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2025 年",
@@ -12256,7 +12359,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12292,7 +12395,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12328,7 +12431,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12364,7 +12467,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12400,7 +12503,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12438,7 +12541,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12474,7 +12577,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12511,7 +12614,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12548,7 +12651,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12585,7 +12688,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12622,7 +12725,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12660,7 +12763,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2023 年",
@@ -12706,7 +12809,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "VLESS"
@@ -12769,7 +12872,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2026 年",
@@ -12813,7 +12916,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "hysteria2 19 anytls 18 vless 2"
@@ -12885,7 +12988,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/nachoneko：近末次检测前30天：节点存活率 81%，抽测下载速度中位 79.9 Mbps，海外延迟中位 103 ms。2026/11/25 18:24:10 · 完成 · 保存 36 个节点结果，29 个在线。；2026/11/25 18:24:10 29/36；2026/11/13 12:28:33 29/36；2026/10/30 11:14:23 31/38。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/nachoneko：近末次检测前30天：节点存活率 81%，抽测下载速度中位 79.9 Mbps，海外延迟中位 103 ms。2026/11/25 18:24:10 · 完成 · 保存 36 个节点结果，29 个在线。；2026/11/25 18:24:10 29/36；2026/11/13 12:28:33 29/36；2026/10/30 11:14:23 31/38。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -12905,7 +13009,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12941,7 +13045,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -12986,7 +13090,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "vless 50"
@@ -13058,7 +13162,8 @@
           "compat": false,
           "regions": false,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/nanoport：近末次检测前30天：节点存活率 58%，抽测下载速度中位 120.5 Mbps，海外延迟中位 78 ms。2026/12/26 14:03:46 · 完成 · 保存 44 个节点结果，24 个在线。；2026/12/26 14:03:46 24/44；2026/12/23 21:30:33 24/44；2026/12/14 20:19:13 32/50；2026/12/10 11:14:59 30/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/nanoport：近末次检测前30天：节点存活率 58%，抽测下载速度中位 120.5 Mbps，海外延迟中位 78 ms。2026/12/26 14:03:46 · 完成 · 保存 44 个节点结果，24 个在线。；2026/12/26 14:03:46 24/44；2026/12/23 21:30:33 24/44；2026/12/14 20:19:13 32/50；2026/12/10 11:14:59 30/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -13078,7 +13183,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13115,7 +13220,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13151,7 +13256,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13190,7 +13295,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13227,7 +13332,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13266,7 +13371,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13302,7 +13407,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13339,7 +13444,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13377,7 +13482,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13414,7 +13519,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13452,7 +13557,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13488,7 +13593,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13525,7 +13630,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13561,7 +13666,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13599,7 +13704,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13638,7 +13743,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13676,7 +13781,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13712,7 +13817,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13741,7 +13846,7 @@
           "source": "VPSKnow · 第三方目录下架记录",
           "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md",
           "date": "2026-12-30",
-          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。现有档案和评分暂保留。"
+          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。历史档案保留；当前推荐状态标记待核。"
         },
         {
           "source": "挂梯子",
@@ -13754,9 +13859,9 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "1"
+          "来源数量": "2"
         },
         "missing": [
           "运营起始年份",
@@ -13770,8 +13875,15 @@
           "设备限制",
           "计费周期",
           "独立测速与长期稳定性证据",
+          "当前运营状态及下架原因",
           "本站实际节点测试"
         ]
+      },
+      "riskReview": {
+        "status": "pending",
+        "date": "2026-12-31",
+        "reason": "2026-12-30第三方目录列入下架名单；原因及服务实际状态待核。历史档案保留，暂不作当前主力推荐。",
+        "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md"
       }
     },
     {
@@ -13794,7 +13906,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13831,7 +13943,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13867,7 +13979,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13906,7 +14018,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13945,7 +14057,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -13981,7 +14093,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14018,7 +14130,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14055,7 +14167,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14093,7 +14205,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14130,7 +14242,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14166,7 +14278,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14203,7 +14315,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14239,7 +14351,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14276,7 +14388,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14320,7 +14432,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "Trojan"
@@ -14387,7 +14499,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14423,7 +14535,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14459,7 +14571,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14495,7 +14607,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14532,7 +14644,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14571,7 +14683,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14611,7 +14723,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14648,7 +14760,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14684,7 +14796,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14724,7 +14836,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25起 / 月",
@@ -14770,7 +14882,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "vless 33 mieru 17"
@@ -14842,7 +14954,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/ssone：近末次检测前30天：节点存活率 91%，抽测下载速度中位 31.2 Mbps，海外延迟中位 247 ms。2026/12/20 23:04:32 · 完成 · 保存 50 个节点结果，38 个在线。；2026/12/20 23:04:32 38/50；2026/12/19 16:54:14 49/50；2026/12/19 16:24:00 48/50；2026/12/17 13:52:02 47/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/ssone：近末次检测前30天：节点存活率 91%，抽测下载速度中位 31.2 Mbps，海外延迟中位 247 ms。2026/12/20 23:04:32 · 完成 · 保存 50 个节点结果，38 个在线。；2026/12/20 23:04:32 38/50；2026/12/19 16:54:14 49/50；2026/12/19 16:24:00 48/50；2026/12/17 13:52:02 47/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -14863,7 +14976,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14900,7 +15013,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14936,7 +15049,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -14975,7 +15088,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15013,7 +15126,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15050,7 +15163,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15086,7 +15199,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15122,7 +15235,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15158,7 +15271,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15194,7 +15307,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15230,7 +15343,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15268,7 +15381,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2022 年",
@@ -15303,7 +15416,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15341,7 +15454,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15378,7 +15491,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20 120GB / 月",
@@ -15414,7 +15527,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15452,7 +15565,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15492,7 +15605,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20起 / 月",
@@ -15528,7 +15641,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15566,7 +15679,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15602,7 +15715,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15641,7 +15754,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2025",
@@ -15677,7 +15790,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15716,7 +15829,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15752,7 +15865,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "月付 ¥20 / 200GB；季付 ¥120（400GB/月）",
@@ -15788,7 +15901,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15827,7 +15940,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15865,7 +15978,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15901,7 +16014,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15937,7 +16050,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -15975,7 +16088,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16011,7 +16124,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16050,7 +16163,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16087,7 +16200,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16123,7 +16236,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16149,6 +16262,12 @@
       "aliases": [],
       "records": [
         {
+          "source": "测机场 · 最新用户样本",
+          "url": "https://cejichang.com/airports/ykkcloud",
+          "date": "2026-12-29",
+          "note": "10次用户检测、7网络、234节点样本，存活率94%、延迟p50 115ms；末次26/28在线，1次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+        },
+        {
           "source": "机场妈妈",
           "url": "https://jichangmom.mom/reviews/ykkcloud/",
           "price": "¥14 / 月 · 150GB",
@@ -16169,9 +16288,9 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "2",
+          "来源数量": "3",
           "运营起始年份": "2023",
           "套餐报价": "¥14 / 月 · 150GB；¥14 / 月 · 150GB / 月",
           "线路": "专线 + 中转",
@@ -16188,9 +16307,13 @@
         ]
       },
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "近末次检测前30天：节点存活率 95%，抽测下载速度中位 108.0 Mbps，海外延迟中位 108 ms。2026/12/22 21:56:42 · 完成 · 保存 28 个节点结果，27 个在线。 东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
         "facts": [
+          [
+            "最新第三方样本",
+            "2026-12-29：10次用户检测、7网络、234节点样本，存活率94%、延迟p50 115ms；末次26/28在线，1次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+          ],
           [
             "最近检测",
             "2026/12/22 21:56:42 · 完成 · 保存 28 个节点结果，27 个在线。"
@@ -16241,7 +16364,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "https://cejichang.com/airports/ykkcloud：近末次检测前30天：节点存活率 95%，抽测下载速度中位 108.0 Mbps，海外延迟中位 108 ms。2026/12/22 21:56:42 · 完成 · 保存 28 个节点结果，27 个在线。；2026/12/22 21:56:42 27/28；2026/12/19 00:44:51 5/5；2026/12/14 09:59:35 26/28。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/ykkcloud：近末次检测前30天：节点存活率 95%，抽测下载速度中位 108.0 Mbps，海外延迟中位 108 ms。2026/12/22 21:56:42 · 完成 · 保存 28 个节点结果，27 个在线。；2026/12/22 21:56:42 27/28；2026/12/19 00:44:51 5/5；2026/12/14 09:59:35 26/28。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。；2026-12-29：维持稳定性3、网络3；样本表现与旧评级接近。 证据 https://cejichang.com/airports/ykkcloud",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -16262,7 +16386,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16310,7 +16434,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3"
         },
@@ -16357,7 +16481,8 @@
           "compat": true,
           "regions": true,
           "flexibility": false,
-          "basis": "具体短时测速与复测但长期记录不足；https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/"
+          "basis": "具体短时测速与复测但长期记录不足；https://vpspo.net/airports/b89d69be5f7236b78267bd545e398c6f/latest/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -16379,7 +16504,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16418,7 +16543,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2024",
@@ -16455,7 +16580,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16481,6 +16606,12 @@
       "aliases": [],
       "records": [
         {
+          "source": "测机场 · 最新用户样本",
+          "url": "https://cejichang.com/airports/yiyuan",
+          "date": "2026-12-30",
+          "note": "12次用户检测、8网络、216节点样本，存活率91%、延迟p50 56ms；末次仅2/18在线，3次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+        },
+        {
           "source": "挂梯子",
           "url": "https://guatizi.com/sites/849.html"
         },
@@ -16498,9 +16629,9 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "2",
+          "来源数量": "3",
           "协议": "vless 14 trojan 4"
         },
         "missing": [
@@ -16517,9 +16648,13 @@
         ]
       },
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "近末次检测前30天：节点存活率 99%，抽测下载速度中位 65.2 Mbps，海外延迟中位 56 ms。2026/12/24 16:35:25 · 完成 · 保存 18 个节点结果，18 个在线。 东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
         "facts": [
+          [
+            "最新第三方样本",
+            "2026-12-30：12次用户检测、8网络、216节点样本，存活率91%、延迟p50 56ms；末次仅2/18在线，3次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+          ],
           [
             "最近检测",
             "2026/12/24 16:35:25 · 完成 · 保存 18 个节点结果，18 个在线。"
@@ -16565,12 +16700,13 @@
         ],
         "plans": [],
         "evaluation": {
-          "stability": 4,
+          "stability": 3,
           "network": 3,
           "compat": false,
           "regions": false,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/yiyuan：近末次检测前30天：节点存活率 99%，抽测下载速度中位 65.2 Mbps，海外延迟中位 56 ms。2026/12/24 16:35:25 · 完成 · 保存 18 个节点结果，18 个在线。；2026/12/24 16:35:25 18/18；2026/12/24 16:18:48 16/18；2026/12/23 23:05:08 18/18；2026/12/20 15:51:58 18/18。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/yiyuan：近末次检测前30天：节点存活率 99%，抽测下载速度中位 65.2 Mbps，海外延迟中位 56 ms。2026/12/24 16:35:25 · 完成 · 保存 18 个节点结果，18 个在线。；2026/12/24 16:35:25 18/18；2026/12/24 16:18:48 16/18；2026/12/23 23:05:08 18/18；2026/12/20 15:51:58 18/18。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。；2026-12-30：相比旧99%样本已有明显下滑且末次异常，稳定性4降为3；运营年份仍待核，暂不显示总分。 证据 https://cejichang.com/airports/yiyuan",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -16591,7 +16727,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20 150GB / 月",
@@ -16629,7 +16765,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16655,6 +16791,12 @@
       "aliases": [],
       "records": [
         {
+          "source": "测机场 · 最新用户样本",
+          "url": "https://cejichang.com/airports/sanfen",
+          "date": "2026-12-30",
+          "note": "16次用户检测、9网络、800节点样本，存活率32%、延迟p50 262ms；末次15/50在线。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+        },
+        {
           "source": "挂梯子",
           "url": "https://guatizi.com/sites/850.html"
         },
@@ -16673,9 +16815,9 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "2",
+          "来源数量": "3",
           "协议": "vmess 50"
         },
         "missing": [
@@ -16692,9 +16834,13 @@
         ]
       },
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "近末次检测前30天：节点存活率 49%，抽测下载速度中位 87.1 Mbps，海外延迟中位 217 ms。2026/12/20 01:39:26 · 完成 · 保存 50 个节点结果，17 个在线。 东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
         "facts": [
+          [
+            "最新第三方样本",
+            "2026-12-30：16次用户检测、9网络、800节点样本，存活率32%、延迟p50 262ms；末次15/50在线。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+          ],
           [
             "最近检测",
             "2026/12/20 01:39:26 · 完成 · 保存 50 个节点结果，17 个在线。"
@@ -16745,7 +16891,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/sanfen：近末次检测前30天：节点存活率 49%，抽测下载速度中位 87.1 Mbps，海外延迟中位 217 ms。2026/12/20 01:39:26 · 完成 · 保存 50 个节点结果，17 个在线。；2026/12/20 01:39:26 17/50；2026/12/19 12:13:53 17/50；2026/12/19 01:57:22 17/50；2026/12/18 10:43:36 15/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/sanfen：近末次检测前30天：节点存活率 49%，抽测下载速度中位 87.1 Mbps，海外延迟中位 217 ms。2026/12/20 01:39:26 · 完成 · 保存 50 个节点结果，17 个在线。；2026/12/20 01:39:26 17/50；2026/12/19 12:13:53 17/50；2026/12/19 01:57:22 17/50；2026/12/18 10:43:36 15/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。；2026-12-30：此前49%现降为32%，维持低稳定性1级；网络数据与稳定性分开，不猜测实际下载性能。 证据 https://cejichang.com/airports/sanfen",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -16765,7 +16912,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16804,7 +16951,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥6 / 月 · 150GB；¥6 / 月 · 150GB / 月；¥99 / 年 · 每月 400GB",
@@ -16844,7 +16991,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20起 / 月",
@@ -16881,7 +17028,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20 130GB / 月",
@@ -16919,7 +17066,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16955,7 +17102,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -16993,7 +17140,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17030,7 +17177,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17067,7 +17214,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥22 150GB / 月",
@@ -17103,7 +17250,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥22/月",
@@ -17140,7 +17287,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17173,7 +17320,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17213,7 +17360,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17250,7 +17397,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17290,7 +17437,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥8起 / 月",
@@ -17330,7 +17477,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25起 / 月",
@@ -17367,7 +17514,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17407,7 +17554,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥23起 / 月",
@@ -17444,7 +17591,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25 168GB / 月",
@@ -17484,7 +17631,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥14.9起 / 月",
@@ -17524,7 +17671,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17566,7 +17713,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2"
         },
@@ -17617,7 +17764,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "公开第三方实测的保守评估；可用节点较上期从14减为13/15，延迟显著上升；香港较快而新加坡偏慢。；证据：https://kerrynotes.com/airport-review-2026-9-2/"
+          "basis": "公开第三方实测的保守评估；可用节点较上期从14减为13/15，延迟显著上升；香港较快而新加坡偏慢。；证据：https://kerrynotes.com/airport-review-2026-9-2/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -17638,7 +17786,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17679,7 +17827,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17715,7 +17863,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17751,7 +17899,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17787,7 +17935,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17823,7 +17971,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17861,7 +18009,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17900,7 +18048,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -17944,7 +18092,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "VLESS"
@@ -18009,7 +18157,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18046,7 +18194,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "未公开（2026 年前后的新机场）",
@@ -18083,7 +18231,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18119,7 +18267,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18155,7 +18303,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18191,7 +18339,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18230,7 +18378,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18269,7 +18417,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18308,7 +18456,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18355,7 +18503,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "地区": "香港、台湾、日本、新加坡、美国、韩国"
@@ -18402,6 +18550,12 @@
       "aliases": [],
       "records": [
         {
+          "source": "测机场 · 最新用户样本",
+          "url": "https://cejichang.com/airports/yeshayun",
+          "date": "2026-12-27",
+          "note": "16次用户检测、11网络、800节点样本，存活率69%、延迟p50 112ms；末次44/50在线，4次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+        },
+        {
           "source": "机场妈妈",
           "url": "https://jichangmom.mom/reviews/yeshayun/",
           "price": "¥12 / 月 · 150GB",
@@ -18431,9 +18585,9 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "3",
+          "来源数量": "4",
           "运营起始年份": "2022",
           "套餐报价": "¥12 / 月 · 150GB；¥12 / 月 · 150GB / 月；¥58 / 年 · 每月 50GB",
           "线路": "专线 + 中转；BGP + 专线",
@@ -18450,9 +18604,13 @@
         ]
       },
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "近末次检测前30天：节点存活率 69%，抽测下载速度中位 88.7 Mbps，海外延迟中位 109 ms。2026/12/24 09:47:39 · 完成 · 保存 50 个节点结果，47 个在线。 东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
         "facts": [
+          [
+            "最新第三方样本",
+            "2026-12-27：16次用户检测、11网络、800节点样本，存活率69%、延迟p50 112ms；末次44/50在线，4次整份订阅全不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+          ],
           [
             "最近检测",
             "2026/12/24 09:47:39 · 完成 · 保存 50 个节点结果，47 个在线。"
@@ -18509,7 +18667,8 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "https://cejichang.com/airports/yeshayun：近末次检测前30天：节点存活率 69%，抽测下载速度中位 88.7 Mbps，海外延迟中位 109 ms。2026/12/24 09:47:39 · 完成 · 保存 50 个节点结果，47 个在线。；2026/12/24 09:47:39 47/50；2026/12/24 09:41:04 47/50；2026/12/23 21:07:02 43/50；2026/12/22 15:40:30 28/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/yeshayun：近末次检测前30天：节点存活率 69%，抽测下载速度中位 88.7 Mbps，海外延迟中位 109 ms。2026/12/24 09:47:39 · 完成 · 保存 50 个节点结果，47 个在线。；2026/12/24 09:47:39 47/50；2026/12/24 09:41:04 47/50；2026/12/23 21:07:02 43/50；2026/12/22 15:40:30 28/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。；2026-12-27：维持稳定性2、网络3；新旧汇总相近。 证据 https://cejichang.com/airports/yeshayun",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -18518,6 +18677,12 @@
       "name": "大哥云",
       "aliases": [],
       "records": [
+        {
+          "source": "测机场 · 最新用户样本",
+          "url": "https://cejichang.com/airports/dageyun",
+          "date": "2026-12-28",
+          "note": "9次用户检测、6网络、360节点样本，有效样本存活率94%（来源注明样本少）、延迟p50 70ms；末次0/40在线且另77次整份不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+        },
         {
           "source": "挂梯子",
           "url": "https://guatizi.com/sites/1624.html"
@@ -18542,9 +18707,9 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "3"
+          "来源数量": "4"
         },
         "missing": [
           "运营起始年份",
@@ -18561,9 +18726,13 @@
         ]
       },
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "summary": "测速周报显示由41/55可用下降至33/50可用，网页成功率70.3%，后续海外检测12月最新39节点全部不通但可能受订阅影响。",
         "facts": [
+          [
+            "最新第三方样本",
+            "2026-12-28：9次用户检测、6网络、360节点样本，有效样本存活率94%（来源注明样本少）、延迟p50 70ms；末次0/40在线且另77次整份不通被排除。 以上为海外服务端第三方非随机样本，不等于国内全天可用率；整份失败可能来自订阅限制。"
+          ],
           [
             "9月中位下载",
             "2.7Mbps"
@@ -18592,12 +18761,13 @@
           }
         ],
         "evaluation": {
-          "stability": 2,
+          "stability": 1,
           "network": 2,
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "公开第三方实测的保守评估；测速周报显示由41/55可用下降至33/50可用，网页成功率70.3%，后续海外检测12月最新39节点全部不通但可能受订阅影响。；证据：https://kerrynotes.com/airport-review-2026-9-2/"
+          "basis": "公开第三方实测的保守评估；测速周报显示由41/55可用下降至33/50可用，网页成功率70.3%，后续海外检测12月最新39节点全部不通但可能受订阅影响。；证据：https://kerrynotes.com/airport-review-2026-9-2/；2026-12-28：有效样本与大量失败报告明显分化；稳定性2降为1，不能推断全线停运。运营年份仍待核。 证据 https://cejichang.com/airports/dageyun",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -18618,7 +18788,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18654,7 +18824,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18693,7 +18863,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18729,7 +18899,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18766,7 +18936,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18802,7 +18972,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18843,7 +19013,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18881,7 +19051,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18919,7 +19089,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18955,7 +19125,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -18992,7 +19162,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25 160GB / 月",
@@ -19030,7 +19200,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19067,7 +19237,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2024 年",
@@ -19103,7 +19273,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19141,7 +19311,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19177,7 +19347,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19213,7 +19383,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19251,7 +19421,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19291,7 +19461,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19329,7 +19499,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19369,7 +19539,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥18起 / 月",
@@ -19409,7 +19579,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19457,7 +19627,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "3"
         },
@@ -19509,7 +19679,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/：连续多次节点可用，网速优良但网页偶发异常。原始公开资料核对，非本站亲测。"
+          "basis": "https://kerrynotes.com/airport-review-2026-08-24/、https://kerrynotes.com/airport-review-2026-9-2/：连续多次节点可用，网速优良但网页偶发异常。原始公开资料核对，非本站亲测。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -19533,7 +19704,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20起 / 月",
@@ -19571,7 +19742,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19608,7 +19779,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥15 50GB / 月",
@@ -19645,7 +19816,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19684,7 +19855,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19729,7 +19900,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "vless 49 trojan 1"
@@ -19801,7 +19972,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/nianyun：近末次检测前30天：节点存活率 68%，抽测下载速度中位 159.6 Mbps，海外延迟中位 83 ms。2026/12/15 21:21:20 · 完成 · 保存 49 个节点结果，31 个在线。；2026/12/15 21:21:20 31/49；2026/11/30 10:33:30 36/50；2026/11/10 22:27:28 22/38；2026/10/21 16:41:26 9/14。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/nianyun：近末次检测前30天：节点存活率 68%，抽测下载速度中位 159.6 Mbps，海外延迟中位 83 ms。2026/12/15 21:21:20 · 完成 · 保存 49 个节点结果，31 个在线。；2026/12/15 21:21:20 31/49；2026/11/30 10:33:30 36/50；2026/11/10 22:27:28 22/38；2026/10/21 16:41:26 9/14。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -19821,7 +19993,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19861,7 +20033,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19903,7 +20075,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19939,7 +20111,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -19975,7 +20147,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20012,7 +20184,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20048,7 +20220,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20085,7 +20257,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20122,7 +20294,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20192,7 +20364,7 @@
         "plans": []
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥25 150GB / 月；¥25/月 · 150GB（历史）",
@@ -20229,7 +20401,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20269,7 +20441,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥8起 / 月",
@@ -20305,7 +20477,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20345,7 +20517,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20起 / 月",
@@ -20390,7 +20562,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "vless 35 trojan 15"
@@ -20462,7 +20634,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/cutecloud：近末次检测前30天：节点存活率 87%，抽测下载速度中位 71.3 Mbps，海外延迟中位 128 ms。2026/11/29 10:49:36 · 完成 · 保存 22 个节点结果，22 个在线。；2026/11/29 10:49:36 22/22；2026/11/27 08:28:17 21/22；2026/11/24 15:39:35 47/50；2026/11/24 15:28:19 40/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/cutecloud：近末次检测前30天：节点存活率 87%，抽测下载速度中位 71.3 Mbps，海外延迟中位 128 ms。2026/11/29 10:49:36 · 完成 · 保存 22 个节点结果，22 个在线。；2026/11/29 10:49:36 22/22；2026/11/27 08:28:17 21/22；2026/11/24 15:39:35 47/50；2026/11/24 15:28:19 40/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -20482,7 +20655,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20519,7 +20692,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20557,7 +20730,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥3 / 月 · 200GB；¥3 / 月 · 200GB / 月；¥12 / 年 · 每月 50GB"
@@ -20595,7 +20768,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20635,7 +20808,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥18起 / 月",
@@ -20674,7 +20847,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2026",
@@ -20713,7 +20886,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20750,7 +20923,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20786,7 +20959,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20823,7 +20996,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20861,7 +21034,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20899,7 +21072,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -20939,7 +21112,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25起 / 月",
@@ -20975,7 +21148,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21015,7 +21188,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21052,7 +21225,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21091,7 +21264,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21128,7 +21301,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21167,7 +21340,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21204,7 +21377,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21241,7 +21414,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21279,7 +21452,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21316,7 +21489,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21353,7 +21526,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21391,7 +21564,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥6 / 月 · 30GB；¥10 / 月 · 100GB / 月",
@@ -21431,7 +21604,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21469,7 +21642,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21506,7 +21679,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21544,7 +21717,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥7 / 月 · 25GB；¥7 / 月 · 25GB / 月；¥168 / 年"
@@ -21586,7 +21759,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "anytls 49 vmess 1"
@@ -21654,7 +21827,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/patutu：近30天有效报告仅1次，不能作当月汇总。2026/12/19 16:46:21 · 完成 · 保存 50 个节点结果，8 个在线。；2026/12/19 16:46:21 8/50；2026/10/14 17:44:48 49/50；2026/10/14 17:38:35 46/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/patutu：近30天有效报告仅1次，不能作当月汇总。2026/12/19 16:46:21 · 完成 · 保存 50 个节点结果，8 个在线。；2026/12/19 16:46:21 8/50；2026/10/14 17:44:48 49/50；2026/10/14 17:38:35 46/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -21674,7 +21848,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21713,7 +21887,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21749,7 +21923,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21788,7 +21962,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21826,7 +22000,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21862,7 +22036,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21902,7 +22076,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25起 / 月",
@@ -21938,7 +22112,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -21975,7 +22149,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22015,7 +22189,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25起 / 月",
@@ -22051,7 +22225,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22088,7 +22262,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥12 70GB / 月",
@@ -22124,7 +22298,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥21/月",
@@ -22164,7 +22338,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20起 / 月",
@@ -22204,7 +22378,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22244,7 +22418,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥9起 / 月",
@@ -22281,7 +22455,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22318,7 +22492,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22354,7 +22528,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22391,7 +22565,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22427,7 +22601,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22464,7 +22638,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥23 150GB / 月",
@@ -22500,7 +22674,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥23/月",
@@ -22538,7 +22712,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22575,7 +22749,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22613,7 +22787,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22655,7 +22829,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "协议": "vless 26 anytls 24"
@@ -22723,7 +22897,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "https://cejichang.com/airports/tangguoyun：近30天有效报告仅1次，不能作当月汇总。2026/12/21 01:15:02 · 完成 · 保存 35 个节点结果，35 个在线。；2026/12/21 01:15:02 35/35；2026/10/22 22:39:50 48/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。"
+          "basis": "https://cejichang.com/airports/tangguoyun：近30天有效报告仅1次，不能作当月汇总。2026/12/21 01:15:02 · 完成 · 保存 35 个节点结果，35 个在线。；2026/12/21 01:15:02 35/35；2026/10/22 22:39:50 48/50。东京等海外服务器检测；节点在线率不等于国内可用率。样本来自用户提交、套餐不同且非随机；整份不通的样本不计入汇总，不能把结果视为本站亲测或长期保证。",
+          "reviewedAt": "2026-12-31"
         }
       }
     },
@@ -22743,7 +22918,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22780,7 +22955,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22819,7 +22994,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22856,7 +23031,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22892,7 +23067,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22929,7 +23104,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -22969,7 +23144,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25起 / 月",
@@ -23005,7 +23180,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23042,7 +23217,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23080,7 +23255,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23117,7 +23292,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23156,7 +23331,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23193,7 +23368,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23230,7 +23405,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23267,7 +23442,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23304,7 +23479,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23341,7 +23516,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23383,7 +23558,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23421,7 +23596,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23458,7 +23633,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥20 120GB / 月",
@@ -23494,7 +23669,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23531,7 +23706,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23568,7 +23743,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥22 120GB / 月",
@@ -23605,7 +23780,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23642,7 +23817,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23677,7 +23852,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23713,7 +23888,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23750,7 +23925,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23787,7 +23962,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -23824,7 +23999,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥15 50GB / 月",
@@ -23870,7 +24045,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "运营起始年份": "2026",
@@ -23935,7 +24110,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥25起 / 月",
@@ -23973,7 +24148,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24070,7 +24245,7 @@
         ]
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2",
           "套餐报价": "¥6 / 月 · 50GB；¥9 / 月 · 100GB / 月；¥99 / 年 · 每月 128GB；另有其他来源记录",
@@ -24107,7 +24282,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥19.9 100GB / 月",
@@ -24144,7 +24319,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥24 150GB / 月",
@@ -24187,7 +24362,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "2"
         },
@@ -24234,7 +24409,8 @@
           "compat": false,
           "regions": true,
           "flexibility": false,
-          "basis": "公开第三方实测的保守评估；可用节点从119/156下滑至102/156，中位下载从54.3降至16.7Mbps；网页成功44.4%。；证据：https://kerrynotes.com/airport-review-2026-9-2/"
+          "basis": "公开第三方实测的保守评估；可用节点从119/156下滑至102/156，中位下载从54.3降至16.7Mbps；网页成功44.4%。；证据：https://kerrynotes.com/airport-review-2026-9-2/",
+          "reviewedAt": "2026-12-31"
         },
         "plans": []
       }
@@ -24257,7 +24433,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24295,7 +24471,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24334,7 +24510,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24374,7 +24550,7 @@
       "tags": [],
       "compat": "资料支持",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "套餐报价": "¥27起 / 月",
@@ -24412,7 +24588,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24449,7 +24625,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24485,7 +24661,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24522,7 +24698,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24560,7 +24736,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24596,7 +24772,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24632,7 +24808,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24669,7 +24845,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24708,7 +24884,7 @@
       "tags": [],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1",
           "运营起始年份": "2023",
@@ -24744,7 +24920,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24781,7 +24957,7 @@
       ],
       "compat": "待核实",
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
           "来源数量": "1"
         },
@@ -24881,11 +25057,15 @@
       ],
       "compat": "资料称仅官方客户端，第三方订阅未确认",
       "profile": {
-        "updated": "2026-12-26",
+        "updated": "2026-12-31",
         "official": "https://as6.uk/",
         "officialNote": "用户指定入口，页面内容与 quickq.io 品牌主站一致；两域名法律归属未独立核验。建议以官方商店开发者和网站为准。",
         "summary": "老牌一键式 VPN，而非已确认支持标准订阅的机场。近期大陆第三方测试显示可完成网页资源测试，但延迟偏高、速度波动大；不适合作为未经试用的 AI Coding 主力，FLClash、v2rayN、sing-box 兼容和长连接稳定性待核。",
         "facts": [
+          [
+            "本轮情报复核",
+            "GreatFire 12月28日新增样本，延迟、速度中位数变化不大；稳定性3、网络2维持不变。"
+          ],
           [
             "运营历史",
             "官网页脚称2015起；2019年同名应用有历史记录，按约7年历史线索估算，连续运营未证实。"
@@ -24896,7 +25076,7 @@
           ],
           [
             "近期测试",
-            "GreatFire 25次中国大陆样本：下载中位2.7 MB/s（21.6 Mbps），网页请求往返614 ms，图片加载稳定性中位100%。"
+            "GreatFire 页面截至12月28日：大陆26次，下载中位2.6 MB/s、延迟630ms、图片加载稳定性中位100%；末次香港2.2MB/s、647ms。"
           ],
           [
             "性能限制",
@@ -24996,13 +25176,14 @@
           "compat": false,
           "regions": true,
           "flexibility": true,
-          "basis": "运营20/20：保守按2019历史上架线索；稳定性21/35：GreatFire重复网页测试但缺连续可用率，有历史投诉；性能10/25：下载波动且网页延迟偏高；兼容与地区5/10：有重点出口样本但未确认第三方标准订阅；报价10/10：商店公开美元价且支持月付。证据 https://cc.greatfire.org/en/provider/QuickQ；未进行本站节点实测。"
+          "basis": "运营20/20：保守按2019历史上架线索；稳定性21/35：GreatFire重复网页测试但缺连续可用率，有历史投诉；性能10/25：下载波动且网页延迟偏高；兼容与地区5/10：有重点出口样本但未确认第三方标准订阅；报价10/10：商店公开美元价且支持月付。证据 https://cc.greatfire.org/en/provider/QuickQ；未进行本站节点实测。；本轮复核：GreatFire 12月28日新增样本，延迟、速度中位数变化不大；稳定性3、网络2维持不变。",
+          "reviewedAt": "2026-12-31"
         }
       },
       "audit": {
-        "date": "2026-12-26",
+        "date": "2026-12-31",
         "fields": {
-          "来源数量": "8",
+          "来源数量": "9",
           "运营起始年份": "2019",
           "套餐报价": "US$24.99/月（美区 App Store）；US$69.99/3个月；US$259.99/年",
           "地区": "日本、新加坡、美国、香港、韩国、德国（近期出口 IP 样本）",
@@ -25021,9 +25202,25 @@
     }
   ],
   "research": {
-    "asOf": "2026-12-26",
+    "asOf": "2026-12-31",
     "catalogAudited": 478,
     "newResearch": 82,
-    "profiles": 86
+    "profiles": 86,
+    "scoreReviewed": 60,
+    "latestSampleUpdates": 8,
+    "scoreReviewScope": "基于现有档案及新增公开来源的编辑复核，原始资料日期不变；并非全部服务商重新实测。",
+    "scoresAvailable": 37,
+    "scoreChanges": [
+      {
+        "id": "二猫云",
+        "previous": 59,
+        "current": null
+      },
+      {
+        "id": "xfltd养鸡场",
+        "previous": 42,
+        "current": 35
+      }
+    ]
   }
 }
