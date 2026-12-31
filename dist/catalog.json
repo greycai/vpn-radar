@@ -399,6 +399,12 @@
       ],
       "records": [
         {
+          "source": "GitHub 按量套餐资料复核",
+          "url": "https://github.com/Tiancheng-Xu/jichang-guide#魔戒机场特点与套餐价格",
+          "date": "2026-12-28",
+          "note": "第三方报告核对官方展示的9档按量包，130GB ¥19.9，最高¥888档为10,240GB；套餐规则为流量用完为止。未下单，未测节点；并非新调价。"
+        },
+        {
           "source": "魔戒官方公告",
           "url": "https://t.me/s/The_Lord_Rings?before=294",
           "year": "2020 年",
@@ -674,7 +680,7 @@
           "regions": "香港、台湾、新加坡、日本 等",
           "payment": "支付宝、微信、USDT",
           "year": "2023",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -850,7 +856,7 @@
           "regions": "香港、台湾、新加坡、日本 等",
           "payment": "支付宝、微信、USDT",
           "year": "2020",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -1058,7 +1064,7 @@
           "regions": "香港、台湾、新加坡、日本 等",
           "payment": "支付宝、微信、USDT",
           "year": "2023",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -1206,7 +1212,7 @@
           "regions": "香港、台湾、新加坡、日本 等",
           "payment": "支付宝、微信、USDT",
           "year": "2023",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -1330,7 +1336,7 @@
           "regions": "香港、台湾、新加坡、日本 等",
           "payment": "支付宝、微信、USDT",
           "year": "2020",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -1428,6 +1434,12 @@
       "aliases": [],
       "records": [
         {
+          "source": "VPSKnow · 第三方目录下架记录",
+          "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md",
+          "date": "2026-12-30",
+          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。现有档案和评分暂保留。"
+        },
+        {
           "source": "机场妈妈",
           "url": "https://jichangmom.mom/reviews/sogoyun/",
           "price": "¥25 / 月 · 150GB",
@@ -1477,7 +1489,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2026",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：新收录；未经本站实测"
         },
         {
@@ -1513,6 +1525,12 @@
       "name": "二猫云",
       "aliases": [],
       "records": [
+        {
+          "source": "VPSKnow · 第三方目录下架记录",
+          "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md",
+          "date": "2026-12-30",
+          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。现有档案和评分暂保留。"
+        },
         {
           "source": "机场妈妈",
           "url": "https://jichangmom.mom/reviews/ermaoyun/",
@@ -1558,7 +1576,7 @@
           "regions": "香港、台湾、新加坡、日本 等",
           "payment": "支付宝、微信、USDT",
           "year": "2023",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -1721,7 +1739,7 @@
           "regions": "香港、台湾、新加坡、日本 等",
           "payment": "支付宝、微信、USDT",
           "year": "2023",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -1867,7 +1885,7 @@
           "regions": "香港、台湾、新加坡、日本 等",
           "payment": "支付宝、微信、USDT",
           "year": "2022",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -1986,7 +2004,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2024",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -2055,7 +2073,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2025",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -2174,7 +2192,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2026",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：新收录；未经本站实测"
         },
         {
@@ -2302,7 +2320,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2024",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -2551,7 +2569,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2024",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -2637,7 +2655,7 @@
           "line": "企业级内网专线",
           "payment": "支付宝、微信、USDT",
           "year": "2024",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -2893,7 +2911,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2023",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -3003,7 +3021,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2023",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -3079,7 +3097,7 @@
           "line": "IEPL",
           "payment": "支付宝、微信、USDT",
           "year": "2024",
-          "date": "2026/10/08",
+          "date": "2026-10-08",
           "note": "该来源报告：正常运营；未经本站实测"
         },
         {
@@ -3287,6 +3305,12 @@
       ],
       "records": [
         {
+          "source": "VPSKnow · 目录更新",
+          "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md",
+          "date": "2026-12-30",
+          "note": "第三方目录12月30日列MESL Cloud ¥50/月起。仅是目录参考报价，具体流量、周期与是否可购以服务商为准。"
+        },
+        {
           "source": "服务商资料",
           "url": "https://mesl.cc/",
           "official": "https://mesl.cc/",
@@ -3415,6 +3439,12 @@
         "GaCloud"
       ],
       "records": [
+        {
+          "source": "海湾评测 · 套餐规格复核",
+          "url": "https://www.myhaiwan.com/posts/2026-airport-plan-naming/",
+          "date": "2026-12-26",
+          "note": "第三方12月整理：三档套餐规格的主要差别为15至29个节点、200至500Mbps标称带宽、3至5个在线IP及300至1500个连接数。未进行独立测速，不作为稳定性承诺。"
+        },
         {
           "source": "Kerry 的学习笔记（跨期测速）",
           "url": "https://kerrynotes.com/wgetcloud-review/",
@@ -7092,6 +7122,12 @@
       "name": "TAG",
       "aliases": [],
       "records": [
+        {
+          "source": "VPSKnow · 目录更新",
+          "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md",
+          "date": "2026-12-30",
+          "note": "第三方目录12月30日同步仍列TAG月付参考¥114/500GB，与12月24日已收录报告一致；不代表结算价或节点可用性已实测。"
+        },
         {
           "source": "机场妈妈",
           "url": "https://jichangmom.mom/reviews/tag/",
@@ -13701,6 +13737,12 @@
       "name": "One Step",
       "aliases": [],
       "records": [
+        {
+          "source": "VPSKnow · 第三方目录下架记录",
+          "url": "https://github.com/everett7623/airport-recommendations-2026/blob/main/README.md",
+          "date": "2026-12-30",
+          "note": "12月30日更新的第三方目录将该名称列入下架名单。原始下架日期、原因与当前服务状态尚未独立核实；不能据此判定停运或跑路。现有档案和评分暂保留。"
+        },
         {
           "source": "挂梯子",
           "url": "https://guatizi.com/sites/3965.html"
@@ -24768,6 +24810,12 @@
         "quickq.io"
       ],
       "records": [
+        {
+          "source": "GreatFire · 最新用户测试样本",
+          "url": "https://cc.greatfire.org/en/provider/QuickQ",
+          "date": "2026-12-28",
+          "note": "12月28日香港出口 macOS 单次样本：下载2.2 MB/s、延迟647 ms、图片加载测试88.9%。截至该页面快照，大陆样本26次，下载中位数2.6 MB/s、延迟中位630 ms。来自用户提交，不能代表全年稳定性或本站实测。"
+        },
         {
           "source": "用户提供入口 · 页面核验",
           "url": "https://as6.uk/",
