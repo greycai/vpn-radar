@@ -22,7 +22,7 @@ Open http://localhost:8000. No build or package installation required.
 
 ## Deployment
 
-The public GitHub Pages site is hosted at https://greycai.github.io/vpn-radar/. The Pages workflow validates and publishes only the `dist/` directory after changes to `main` or successful Directory source monitor runs, and can also be run manually. The ChatGPT Site remains a separate snapshot. No paid API or custom domain is required.
+The public GitHub Pages site is hosted at https://metri-vanta.github.io/vpn-radar/. The Pages workflow validates and publishes only the `dist/` directory after changes to `main` or successful Directory source monitor runs, and can also be run manually. The ChatGPT Site remains a separate snapshot. No paid API or custom domain is required.
 
 ## Roadmap
 
@@ -53,3 +53,7 @@ Recommendation score: operating history 20 (4 points per conservative estimated 
 ### Evidence audit and labels (v5)
 
 The dedicated label column replaces the relative price-band benchmark. User endorsements are distinct from editorial quality candidates and operating age. All catalog records undergo field-level audit; this is not independent performance testing. New cited profiles preserve dated third-party evidence and risks. Records without sufficient evidence remain unscored. To merge reviewed research, run `python scripts/audit_catalog.py --date YYYY-MM-DD research.json ...`. The source monitor does not automatically perform deep assessments.
+
+### Catalog-wide review (2026-12-31)
+
+All 478 existing entries received a review record. Original sources for 472 entries were retrieved; five new detailed profiles and three enhanced existing profiles are included. `review` distinguishes initial directory-based assessment from deep-profile review. `webStatus` and `httpProbe` are attributed third-party website observations, not proxy node tests. Risk alerts are provisional and suppress the recommendation score without deleting historical evidence. Review dates are retrieval/review dates; dated observations preserve their original dates. Structured GiB traffic is converted to decimal GB for filtering, while plan quotes retain their original unit. No subscriptions, logins or node tests were performed.

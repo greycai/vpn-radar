@@ -37,3 +37,15 @@ assert.equal(F.matches(qm,{basis:'monthly',budget:'0:200'}),false);
 assert.equal(evaluated('quickqvpn').score,66);
 assert.equal(evaluated('quickqvpn').qualityBenchmark,false);
 assert.equal(qm.plans[0].traffic,null);
+
+// The catalog-wide review is review metadata, not newly measured node performance.
+assert.equal(new Set(catalog.items.map(x=>x.id)).size,catalog.items.length);
+assert.equal(catalog.items.filter(x=>x.review?.date===catalog.research.asOf).length,catalog.items.length);
+for(const x of catalog.items.filter(x=>x.riskReview?.status==='pending')){
+  assert.equal(evaluated(x.id).score,null);
+  assert.equal(evaluated(x.id).qualityBenchmark,false);
+}
+const flower=prof('flowercloud花云');
+assert.equal(F.providerMeta(flower).plans[0].traffic,150*1.073741824);
+assert.equal(F.floor(F.providerMeta(flower),'monthly'),39);
+assert.equal(F.providerMeta(prof('bywave')).plans.find(p=>p.mode==='year').traffic,null);
